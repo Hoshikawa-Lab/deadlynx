@@ -1,0 +1,26 @@
+id: usenix-security-2027
+venue: usenix-security
+year: 2027
+location:
+  city: Denver
+  country: US
+event: { start: 2027-08-11, end: 2027-08-13 }
+deadlines:
+  - { kind: abstract,     cycle: "Cycle 1", date: 2026-08-18, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 1", date: 2026-08-25, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 1", date: 2026-12-03, timezone: AoE }
+  - { kind: camera_ready, cycle: "Cycle 1", date: 2027-01-14, timezone: AoE }
+  - { kind: abstract,     cycle: "Cycle 2", date: 2027-01-19, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 2", date: 2027-01-26, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 2", date: 2027-05-06, timezone: AoE }
+  - { kind: camera_ready, cycle: "Cycle 2", date: 2027-06-03, timezone: AoE }
+links:
+  website: https://www.usenix.org/conference/usenixsecurity27
+  cfp: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+sources:
+  - https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Registration (title, authors, abstract, topics) is mandatory one week before submission."
+  ja: "投稿の 1 週間前までに論文登録（題目・著者・要旨・トピック）が必須です。"

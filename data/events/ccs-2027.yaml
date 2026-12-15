@@ -1,0 +1,17 @@
+id: ccs-2027
+venue: ccs
+year: 2027
+location:
+  city: Atlanta
+  country: US
+event: { start: 2027-10-11, end: 2027-10-15 }
+deadlines: []
+links:
+  website: https://sigsac.org/ccs/CCS2027/
+sources:
+  - https://sigsac.org/ccs/CCS2027/
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Submission deadlines have not been announced yet."
+  ja: "投稿締切はまだ発表されていません。"

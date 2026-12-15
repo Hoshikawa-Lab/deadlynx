@@ -1,0 +1,32 @@
+# 対象学会の一覧。分野を増やすときは tags を足す。
+- id: sp
+  short: IEEE S&P
+  name:
+    en: IEEE Symposium on Security and Privacy
+  tier: 1
+  tags: [security]
+  website: https://www.ieee-security.org/TC/SP-Index.html
+
+- id: usenix-security
+  short: USENIX Security
+  name:
+    en: USENIX Security Symposium
+  tier: 1
+  tags: [security]
+  website: https://www.usenix.org/conferences/byname/108
+
+- id: ccs
+  short: ACM CCS
+  name:
+    en: ACM Conference on Computer and Communications Security
+  tier: 1
+  tags: [security]
+  website: https://www.sigsac.org/ccs.html
+
+- id: ndss
+  short: NDSS
+  name:
+    en: Network and Distributed System Security Symposium
+  tier: 1
+  tags: [security]
+  website: https://www.ndss-symposium.org/

@@ -1,0 +1,25 @@
+name: 日程の誤りを報告 / Report a wrong date
+description: 掲載している締切・開催日などの誤りを報告する
+labels: [data-error]
+body:
+  - type: input
+    id: event
+    attributes:
+      label: 学会と年 / Conference and year
+      placeholder: "例: NDSS 2027"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 誤っている内容 / What is wrong
+      placeholder: "例: Fall サイクルの投稿締切が 8/19 になっているが、正しくは …"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 正しい情報の出典 URL / Source URL
+      description: できれば公式サイトの URL を書いてください
+    validations:
+      required: true
