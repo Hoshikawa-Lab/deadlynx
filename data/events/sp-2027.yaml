@@ -1,0 +1,27 @@
+id: sp-2027
+venue: sp
+year: 2027
+location:
+  city: Montreal
+  country: CA
+  venue: Le Centre Sheraton Montreal Hotel
+event: { start: 2027-05-17, end: 2027-05-20 }
+deadlines:
+  - { kind: abstract,     cycle: "First",  date: 2026-06-04, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "First",  date: 2026-06-11, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "First",  date: 2026-09-11, timezone: AoE }
+  - { kind: camera_ready, cycle: "First",  date: 2026-10-16, time: "23:59", timezone: AoE }
+  - { kind: abstract,     cycle: "Second", date: 2026-11-10, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Second", date: 2026-11-17, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Second", date: 2027-03-05, timezone: AoE }
+  - { kind: camera_ready, cycle: "Second", date: 2027-04-08, time: "23:59", timezone: AoE }
+links:
+  website: https://sp2027.ieee-security.org/
+  cfp: https://sp2027.ieee-security.org/cfpapers.html
+sources:
+  - https://sp2027.ieee-security.org/cfpapers.html
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Cycle 2 dates after submission may be adjusted by the PC chairs."
+  ja: "第 2 サイクルの投稿後の日程は PC 委員長が調整する場合があります。"

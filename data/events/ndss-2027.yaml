@@ -1,0 +1,26 @@
+id: ndss-2027
+venue: ndss
+year: 2027
+location:
+  city: Seoul
+  country: KR
+  venue: Grand InterContinental Seoul Parnas
+event: { start: 2027-03-22, end: 2027-03-26 }
+deadlines:
+  - { kind: submission,   cycle: "Summer", date: 2026-05-06, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Summer", date: 2026-07-29, timezone: AoE }
+  - { kind: camera_ready, cycle: "Summer", date: 2026-09-30, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Fall",   date: 2026-08-19, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Fall",   date: 2026-12-02, timezone: AoE }
+  - { kind: camera_ready, cycle: "Fall",   date: 2027-02-07, time: "23:59", timezone: AoE }
+links:
+  website: https://www.ndss-symposium.org/ndss2027/
+  cfp: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+sources:
+  - https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+  - https://www.ndss-symposium.org/ndss2027/
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "The Summer cycle notification date was marked tentative in the CFP."
+  ja: "Summer サイクルの採否通知日は CFP 上で「暫定」とされていました。"
