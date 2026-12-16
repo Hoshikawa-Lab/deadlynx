@@ -111,6 +111,14 @@
   tier: 2
   tags: [security, crypto]
 
+- id: iwsec
+  short: IWSEC
+  name:
+    en: International Workshop on Security
+  tier: 2
+  tags: [security]
+  website: https://www.iwsec.org/
+
 # ---- Tier 3（国内・産業系） ----
 - id: codeblue
   short: CODE BLUE
@@ -136,6 +144,14 @@
   tier: 2
   tags: [security, crypto]
   website: https://www.iacr.org/meetings/crypto/
+
+- id: asiacrypt
+  short: Asiacrypt
+  name:
+    en: International Conference on the Theory and Application of Cryptology and Information Security
+  tier: 2
+  tags: [security, crypto]
+  website: https://www.iacr.org/meetings/asiacrypt/
 
 - id: ches
   short: CHES
@@ -188,6 +204,43 @@
   tier: 3
   tags: [security, crypto, domestic]
   website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ISEC
+
+- id: ipsj-csec
+  short: CSEC研究会
+  name:
+    en: IPSJ Special Interest Group on Computer Security (CSEC)
+    ja: 情報処理学会 コンピュータセキュリティ研究会
+  tier: 3
+  tags: [security, domestic]
+  website: https://www.iwsec.org/csec/
+
+- id: ipsj-spt
+  short: SPT研究会
+  name:
+    en: IPSJ Special Interest Group on Security Psychology and Trust (SPT)
+    ja: 情報処理学会 セキュリティ心理学とトラスト研究会
+  tier: 3
+  tags: [security, domestic]
+  website: https://info.spt.ipsj.or.jp/
+
+# ---- Tier 3（国内シンポジウム） ----
+- id: css
+  short: CSS
+  name:
+    en: Computer Security Symposium
+    ja: コンピュータセキュリティシンポジウム
+  tier: 3
+  tags: [security, domestic]
+  website: https://www.iwsec.org/css/
+
+- id: scis
+  short: SCIS
+  name:
+    en: Symposium on Cryptography and Information Security
+    ja: 暗号と情報セキュリティシンポジウム
+  tier: 3
+  tags: [security, crypto, domestic]
+  website: https://www.iwsec.org/scis/2027/
 
 # ======== ネットワーク ========
 # ---- Tier 1 ----
@@ -259,6 +312,15 @@
   tags: [network, domestic]
   website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-NS
 
+- id: ieice-ia
+  short: IA研究会
+  name:
+    en: IEICE Technical Committee on Internet Architecture (IA)
+    ja: 電子情報通信学会 インターネットアーキテクチャ研究会
+  tier: 3
+  tags: [network, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-IA
+
 # ======== システム ========
 # ---- Tier 1 ----
 - id: osdi
@@ -268,6 +330,14 @@
   tier: 1
   tags: [systems, os]
   website: https://www.usenix.org/conferences/byname/179
+
+- id: sosp
+  short: SOSP
+  name:
+    en: ACM Symposium on Operating Systems Principles
+  tier: 1
+  tags: [systems, os]
+  website: https://sigops.org/s/conferences/sosp/
 
 # ---- Tier 2 ----
 - id: eurosys
@@ -301,6 +371,14 @@
   tier: 1
   tags: [systems, architecture]
   website: https://www.iscaconf.org/
+
+- id: micro
+  short: MICRO
+  name:
+    en: IEEE/ACM International Symposium on Microarchitecture
+  tier: 1
+  tags: [systems, architecture]
+  website: https://microarch.org/
 
 - id: hpca
   short: HPCA
@@ -470,5 +548,5 @@
     en: Forum on Data Engineering and Information Management
     ja: データ工学と情報マネジメントに関するフォーラム
   tier: 3
-  tags: [systems, database]
+  tags: [systems, database, domestic]
   website: https://pub.confit.atlas.jp/ja/event/deim2027

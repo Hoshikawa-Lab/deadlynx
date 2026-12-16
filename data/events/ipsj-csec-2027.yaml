@@ -1,0 +1,15 @@
+id: ipsj-csec-2027
+venue: ipsj-csec
+year: 2027
+location: { country: JP }
+deadlines: []
+links:
+  website: https://www.iwsec.org/csec/
+sources:
+  - https://www.iwsec.org/csec/
+  - https://ken.ieice.org/ken/program/index.php?tgid=IPSJ-CSEC
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。次の回（第 116 回以降）はまだ発表されていません。第 115 回は 2026/12/10〜11 に下呂で開かれました（EIP・SPT 研究会と合同）。
+  en: This group meets several times a year. The next meeting (116th or later) is not announced yet. The 115th met Dec 10–11, 2026 in Gero (jointly with EIP and SPT).

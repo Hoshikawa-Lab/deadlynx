@@ -1,0 +1,19 @@
+id: scis-2027
+venue: scis
+year: 2027
+location: { city: Hiroshima, country: JP, venue: "広島国際会議場" }
+event: { start: 2027-01-26, end: 2027-01-29 }
+deadlines:
+  - { kind: abstract,   label: { en: "Presentation application", ja: "講演新規申込" }, date: 2026-11-30, timezone: Asia/Tokyo }
+  - { kind: submission, label: { en: "Web abstract and paper", ja: "WEB概要・講演原稿提出" }, date: 2026-12-15, time: "23:59", timezone: Asia/Tokyo }
+links:
+  website: https://www.iwsec.org/scis/2027/
+  cfp: https://www.iwsec.org/scis/2027/cfp.html
+sources:
+  - https://www.iwsec.org/scis/2027/outline.html
+  - https://www.iwsec.org/scis/2027/cfp.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 現地開催です。査読による絞り込みはありません。発表には先に参加登録が必要です。
+  en: Onsite only. Papers are not peer-reviewed. Presenters must register before applying.

@@ -1,0 +1,14 @@
+id: asiacrypt-2027
+venue: asiacrypt
+year: 2027
+location: { city: Nagoya, country: JP }
+deadlines: []
+links:
+  website: https://www.iacr.org/meetings/asiacrypt/
+sources:
+  - https://www.iacr.org/meetings/asiacrypt/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 開催地（名古屋）だけが発表されています。日程と締切はまだ発表されていません。
+  en: Only the location (Nagoya) is announced. Dates and deadlines are not announced yet.
