@@ -13,20 +13,23 @@ import { createHash } from "node:crypto";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { loadData } from "./data.ts";
-import { PAGES_DIR, STATE_FILE, keyOf } from "./pages.ts";
+import { PAGES_DIR, STATE_FILE, htmlToText, keyOf } from "./pages.ts";
 
 /* ---------------- 設定 ---------------- */
 const USER_AGENT = "Mozilla/5.0 (compatible; conference-deadline-watcher/0.1)";
 const TIMEOUT_MS = 30_000;
 const CONCURRENCY = 4; // 全体の同時取得数（同じホストへは 1 本ずつ）
 const SHORT_TEXT = 400; // これより短い本文は「JavaScript で描画するページかも」として知らせる
-const STALE_DAYS = 30; // verified_at がこれより古いイベントを知らせる
+const STALE_DAYS = 30;
+const HASH_VERSION = 2; // verified_at がこれより古いイベントを知らせる
 
 
 type PageState = {
   url: string;
   events: string[];
   hash: string | null;
+  /** ハッシュの作り方の版。版が変わったときは、比較せずに基準だけを作り直す */
+  hv?: number;
   status: "ok" | "error";
   error?: string;
   http?: number;
@@ -48,37 +51,6 @@ const reportPath = argOf("--report");
 /** 変更があったページを参照しているイベントの一覧（JSON）の出力先。M2b の抽出が読む */
 const changedOut = argOf("--changed-out");
 const only = argOf("--only")?.split(",").map((s) => s.trim()).filter(Boolean);
-
-/* ---------------- HTML → テキスト ---------------- */
-const ENTITIES: Record<string, string> = {
-  amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ndash: "–", mdash: "—",
-  hellip: "…", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", middot: "·", copy: "©", reg: "®",
-};
-function decodeEntities(s: string) {
-  return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e: string) => {
-    if (e[0] === "#") {
-      const n = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
-      return Number.isFinite(n) && n > 0 && n < 0x110000 ? String.fromCodePoint(n) : m;
-    }
-    return ENTITIES[e.toLowerCase()] ?? m;
-  });
-}
-/** 本文の比較に使うテキスト。見た目に関係しない部分（script, style, 属性など）は捨てる */
-export function htmlToText(html: string) {
-  let s = html
-    .replace(/<!--[\s\S]*?-->/g, "")
-    .replace(/<(script|style|noscript|svg|template|head|iframe)\b[\s\S]*?<\/\1\s*>/gi, "")
-    .replace(/<br\s*\/?>/gi, "\n")
-    .replace(/<\/?(p|div|section|article|header|footer|main|nav|aside|li|ul|ol|tr|table|thead|tbody|h[1-6]|dt|dd|dl|blockquote|pre|form|fieldset)\b[^>]*>/gi, "\n")
-    .replace(/<\/?(td|th)\b[^>]*>/gi, "\t")
-    .replace(/<[^>]+>/g, "");
-  s = decodeEntities(s);
-  return s
-    .split("\n")
-    .map((line) => line.replace(/[ \t 　]+/g, " ").trim())
-    .filter(Boolean)
-    .join("\n");
-}
 
 /* ---------------- 変わった行の抜粋 ---------------- */
 const DIFF_MAX_LINES = 12;
@@ -177,13 +149,17 @@ await runLimited([...targets.keys()], (u) => new URL(u).hostname, async (url) =>
   const prev = state[key];
   try {
     const { text, http } = await fetchText(url);
-    const hash = createHash("sha256").update(text).digest("hex");
-    const kind: Result["kind"] = !prev?.hash ? "new" : prev.hash !== hash ? "changed" : prev.status === "error" ? "recovered" : "same";
+    // 行の並び順は日程と関係がなく、配信元によって変わることがある（スポンサー一覧など）。
+    // そこで、重複を除いて並べ替えた行の集まりでハッシュを取り、並び順だけの違いは変更とみなさない
+    const hash = createHash("sha256").update([...new Set(text.split("\n"))].sort().join("\n")).digest("hex");
+    const kind: Result["kind"] = !prev?.hash ? "new"
+      : prev.hv !== HASH_VERSION ? (prev.status === "error" ? "recovered" : "same") // 作り方が変わった直後は基準を作り直すだけ
+      : prev.hash !== hash ? "changed" : prev.status === "error" ? "recovered" : "same";
     const file = join(PAGES_DIR, `${key}.txt`);
     const diff = kind === "changed" && existsSync(file) ? lineDiff(readFileSync(file, "utf8"), `# ${url}\n\n${text}\n`) : undefined;
     writeFileSync(file, `# ${url}\n\n${text}\n`);
     state[key] = {
-      url, events: evs, hash, status: "ok", http, chars: text.length,
+      url, events: evs, hash, hv: HASH_VERSION, status: "ok", http, chars: text.length,
       first_seen: prev?.first_seen ?? nowIso,
       last_changed: kind === "changed" || kind === "new" ? nowIso : prev?.last_changed ?? null,
     };
