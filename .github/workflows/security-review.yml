@@ -45,7 +45,6 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-      id-token: write
     env:
       HAS_CLAUDE_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
     steps:
@@ -59,6 +58,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # Claude の GitHub App は入れず、このジョブの権限（PR へのコメントだけ）のトークンを使う
+          github_token: ${{ github.token }}
           claude_args: >-
             --allowedTools "Read,Glob,Grep,Bash(git diff:*),Bash(git log:*),Bash(gh pr comment:*)"
             --disallowedTools "Read(data/watch/pages/**),Grep(data/watch/pages/**)"
