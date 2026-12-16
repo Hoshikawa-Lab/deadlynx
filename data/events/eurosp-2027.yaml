@@ -1,0 +1,15 @@
+id: eurosp-2027
+venue: eurosp
+year: 2027
+location: { city: Madrid, country: ES }
+event: { start: 2027-07-05, end: 2027-07-09 }
+deadlines: []
+links:
+  website: https://eurosp2027.ieee-security.org/
+sources:
+  - https://eurosp2027.ieee-security.org/
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Only the dates and city are on the official site so far; deadlines are not posted."
+  ja: "公式サイトには開催日と開催地のみ掲載されています。締切は未掲載です。"

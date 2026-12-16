@@ -1,0 +1,19 @@
+id: hpdc-2027
+venue: hpdc
+year: 2027
+location: { city: Atlanta, country: US, venue: "Atlanta Hyatt Regency" }
+event: { start: 2027-06-07, end: 2027-06-10 }
+deadlines:
+  - { kind: abstract,     date: 2027-01-11, timezone: AoE }
+  - { kind: submission,   date: 2027-01-18, timezone: AoE }
+  - { kind: notification, date: 2027-03-30, timezone: AoE }
+links:
+  website: https://hpdc.sci.utah.edu/2027/
+  cfp: https://hpdc.sci.utah.edu/2027/calls-cfp.html
+sources:
+  - https://hpdc.sci.utah.edu/2027/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Part of FCRC 2027. Main conference Jun 7–9, workshops Jun 10. The submission deadline is firm and there is no rebuttal phase."
+  ja: "FCRC 2027 の一部。本会議は 6/7〜9、ワークショップは 6/10 です。投稿締切の延長はなく、反論期間もありません。"

@@ -1,0 +1,24 @@
+id: vldb-2027
+venue: vldb
+year: 2027
+location: { city: Athens, country: GR, venue: "InterContinental Athenaeum Athens" }
+event: { start: 2027-08-23, end: 2027-08-27 }
+deadlines:
+  - { kind: abstract,     cycle: "Jan", date: 2026-12-25, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: submission,   cycle: "Jan", date: 2027-01-01, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: abstract,     cycle: "Feb", date: 2027-01-25, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: submission,   cycle: "Feb", date: 2027-02-01, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: abstract,     cycle: "Mar", date: 2027-02-25, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: submission,   cycle: "Mar", date: 2027-03-01, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: notification, cycle: "Mar", date: 2027-04-15, timezone: America/Los_Angeles }
+links:
+  website: https://www.vldb.org/2027/
+  cfp: https://www.vldb.org/2027/call-for-research-track.html
+sources:
+  - https://www.vldb.org/2027/important-dates.html
+  - https://www.vldb.org/2027/call-for-research-track.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Research papers go to PVLDB Vol. 20 with monthly deadlines: submission on the 1st of every month until March 2027, abstract on the 25th of the previous month, notification on the 15th of the next month (5 p.m. PT). Only the remaining deadlines are listed. Papers accepted by Jul 1, 2027 are presented at VLDB 2027."
+  ja: "研究論文は PVLDB Vol. 20 への毎月投稿です。投稿締切は 2027 年 3 月まで毎月 1 日、アブストラクトは前月 25 日、採否通知は翌月 15 日（いずれも太平洋時間 17:00）。ここでは残りの締切だけを載せています。2027/7/1 までに採録された論文が VLDB 2027 で発表されます。"

@@ -1,0 +1,121 @@
+# 公式ページの変更検知（M2a）と日程の自動抽出（M2b）
+# 週 2 回、各学会の公式ページを取得して本文を前回と比べる。
+# - 本文のスナップショット（data/watch/pages/）は他者の文章なので公開せず、Actions のキャッシュに置く
+#   （7 日使わないと消えるため週 2 回動かす。消えても比較はハッシュでできる。抜粋が出ないだけ）
+# - 変更があれば、ハッシュ（data/watch/state.json）を更新する PR を作る。変わった行の抜粋は PR の本文に載せる
+# - Secret CLAUDE_CODE_OAUTH_TOKEN があれば、変更があったページから Claude（Haiku）で日程を読み取り、
+#   data/events/ の更新案を同じ PR に入れる（引用がページに実在するものだけ。マージは人が判断する）
+# - 新しく取得できなくなったページがあれば Issue で知らせる
+name: watch
+
+on:
+  schedule:
+    - cron: "0 21 * * 0,3" # 毎週月曜と木曜の 06:00 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      HAS_CLAUDE_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Restore page snapshots
+        uses: actions/cache/restore@v4
+        with:
+          path: data/watch/pages
+          key: watch-pages-${{ github.run_id }}
+          restore-keys: watch-pages-
+
+      - name: Check official pages
+        id: watch
+        run: npm run watch -- --report "$RUNNER_TEMP/report.md" --changed-out "$RUNNER_TEMP/changed.json"
+
+      - name: Save page snapshots
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/watch/pages
+          key: watch-pages-${{ github.run_id }}
+
+      - name: Extract dates with Claude
+        id: extract
+        if: steps.watch.outputs.changed != '0' && env.HAS_CLAUDE_TOKEN == 'true'
+        continue-on-error: true
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          npm run extract -- --changed "$RUNNER_TEMP/changed.json" --report "$RUNNER_TEMP/extract.md"
+          # 更新案がデータ全体の検証を通らなければ取り消す
+          if ! npm run validate; then
+            git checkout -- data/events
+            printf '\n> 更新案がデータの検証を通らなかったため、data/events/ の変更は取り消しました。\n' >> "$RUNNER_TEMP/extract.md"
+          fi
+          printf '\n---\n\n' >> "$RUNNER_TEMP/report.md"
+          cat "$RUNNER_TEMP/extract.md" >> "$RUNNER_TEMP/report.md"
+
+      - name: Open or update the pull request
+        if: steps.watch.outputs.changed != '0' || steps.watch.outputs.new != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: watch/pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add data/watch data/events
+          git commit -m "watch: 公式ページの変更を記録 ($(date -u +%F))"
+          git push --force origin "$BRANCH"
+          title="公式ページの変更を確認してください ($(date -u +%F))"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --title "$title" --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh pr create --head "$BRANCH" --base "${{ github.event.repository.default_branch }}" \
+              --title "$title" --body-file "$RUNNER_TEMP/report.md"
+          fi
+
+      - name: Report new failures as an issue
+        if: steps.watch.outputs.new_errors != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create watch --color BFD4F2 --description "公式ページの変更検知" --force
+          issue=$(gh issue list --label watch --state open --json number --jq '.[0].number')
+          if [ -n "$issue" ]; then
+            gh issue comment "$issue" --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh issue create --label watch --title "公式ページを取得できなくなりました" --body-file "$RUNNER_TEMP/report.md"
+          fi
+
+      - name: Save failure records when nothing needs review
+        # ページの変更がなくても、取得の失敗・回復の記録は main に残す（同じ失敗を毎週「新しい失敗」として知らせないため）
+        if: steps.watch.outputs.changed == '0' && steps.watch.outputs.new == '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/watch
+          if ! git diff --cached --quiet; then
+            git commit -m "watch: 取得の失敗・回復を記録 ($(date -u +%F))"
+            git push
+          fi
+
+      - name: Summary
+        if: always()
+        run: cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY" || true

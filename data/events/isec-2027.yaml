@@ -1,0 +1,16 @@
+id: isec-2027
+venue: isec
+year: 2027
+location: { country: JP }
+event: { start: 2027-03-18, end: 2027-03-19 }
+deadlines:
+  - { kind: submission, label: { en: "Presentation application", ja: "発表申込" }, date: 2027-01-13, timezone: Asia/Tokyo }
+links:
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ISEC
+sources:
+  - https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ISEC
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。ここでは発表申込を受け付けている次の回を表示しています（ISEC/IT/RCC/WBS 合同研究会）。
+  en: This committee meets several times a year. Shown here is the next meeting still accepting presentation applications (joint meeting of ISEC, IT, RCC and WBS).

@@ -1,0 +1,23 @@
+id: sc-2027
+venue: sc
+year: 2027
+location: { city: Denver, country: US, venue: "Colorado Convention Center" }
+event: { start: 2027-11-14, end: 2027-11-19 }
+deadlines:
+  - { kind: abstract,     date: 2027-03-25, timezone: AoE }
+  - { kind: submission,   date: 2027-04-01, timezone: AoE }
+  - { kind: other,        label: { en: "AD appendix due", ja: "AD 付録の提出" }, date: 2027-04-28, timezone: AoE }
+  - { kind: rebuttal,     date: 2027-06-03, timezone: AoE }
+  - { kind: notification, date: 2027-07-01, timezone: AoE }
+  - { kind: camera_ready, date: 2027-08-30, timezone: AoE }
+links:
+  website: https://sc27.supercomputing.org/
+  cfp: https://sc27.supercomputing.org/program/papers/
+sources:
+  - https://sc27.supercomputing.org/
+  - https://sc27.supercomputing.org/program/papers/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Submissions open Feb 25 and the paper deadline has no extensions. The page gives no time zone, so AoE is shown. Review/rebuttal period is May 31 – Jun 3; paper presentations are Nov 16–18."
+  ja: "投稿受付は 2/25 から。投稿締切の延長はありません。公式ページにタイムゾーンの記載がないため AoE として表示しています。査読・反論期間は 5/31〜6/3、論文発表は 11/16〜18 です。"

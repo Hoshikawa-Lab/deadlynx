@@ -17,6 +17,9 @@ const timezone = z.string().refine((tz) => {
   }
 }, "AoE か IANA タイムゾーン名（例: Asia/Tokyo）を指定してください");
 
+/** 画面にリンクとして出すので https のみ許可する（javascript: などを防ぐ） */
+const httpsUrl = z.string().url().refine((u) => u.startsWith("https://"), "https:// で始まる URL にしてください");
+
 const localized = z.object({
   en: z.string().min(1),
   ja: z.string().min(1).optional(),
@@ -56,7 +59,7 @@ export const Venue = z
     name: localized,
     tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     tags: z.array(z.string()).default([]),
-    website: z.string().url().optional(),
+    website: httpsUrl.optional(),
   })
   .strict();
 
@@ -77,13 +80,13 @@ export const Event = z
     deadlines: z.array(Deadline).default([]),
     links: z
       .object({
-        website: z.string().url().optional(),
-        cfp: z.string().url().optional(),
+        website: httpsUrl.optional(),
+        cfp: httpsUrl.optional(),
       })
       .strict()
       .default({}),
     /** 情報の出典 URL（必須） */
-    sources: z.array(z.string().url()).min(1, "出典 URL を少なくとも 1 つ書いてください"),
+    sources: z.array(httpsUrl).min(1, "出典 URL を少なくとも 1 つ書いてください"),
     verified_at: isoDate,
     /** confirmed: 公式発表済み / estimated: 前年などからの推定 */
     status: z.enum(["confirmed", "estimated"]),

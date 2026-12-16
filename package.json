@@ -1,8 +1,8 @@
 {
-  "name": "conf-timetable",
+  "name": "deadlynx",
   "version": "0.1.0",
   "private": true,
-  "description": "Security conference deadlines and schedules as a calendar-style timetable",
+  "description": "A timeline of academic conference deadlines and dates",
   "type": "module",
   "license": "MIT",
   "engines": {
@@ -10,6 +10,11 @@
   },
   "scripts": {
     "validate": "tsx scripts/validate.ts",
+    "preview": "tsx scripts/preview.ts",
+    "build": "tsx scripts/build.ts",
+    "watch": "tsx scripts/watch.ts",
+    "extract": "tsx scripts/extract.ts",
+    "pr-check": "tsx scripts/pr-check.ts",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {

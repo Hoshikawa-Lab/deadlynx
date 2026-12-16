@@ -1,0 +1,20 @@
+id: asiaccs-2027
+venue: asiaccs
+year: 2027
+location: { city: Macau, country: MO, venue: "Wynn Palace, Macau" }
+event: { start: 2027-07-12, end: 2027-07-16 }
+deadlines:
+  - { kind: submission,   cycle: "1st round", date: 2026-08-21, timezone: AoE }
+  - { kind: notification, cycle: "1st round", date: 2026-11-13, timezone: AoE }
+  - { kind: camera_ready, cycle: "1st round", date: 2026-12-11, timezone: AoE }
+  - { kind: submission,   cycle: "2nd round", date: 2026-12-11, timezone: AoE }
+  - { kind: notification, cycle: "2nd round", date: 2027-03-31, timezone: AoE }
+  - { kind: camera_ready, cycle: "2nd round", date: 2027-05-07, timezone: AoE }
+links:
+  website: https://asiaccs2027.cityu.edu.mo/home/index.html
+  cfp: https://asiaccs2027.cityu.edu.mo/call-for-papers/
+sources:
+  - https://asiaccs2027.cityu.edu.mo/call-for-papers/
+  - https://asiaccs2027.cityu.edu.mo/conference-venue/index.html
+verified_at: 2026-12-15
+status: confirmed

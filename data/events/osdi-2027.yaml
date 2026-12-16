@@ -1,0 +1,20 @@
+id: osdi-2027
+venue: osdi
+year: 2027
+location: { city: Baltimore, country: US, venue: "Hyatt Regency Baltimore Inner Harbor" }
+event: { start: 2027-07-07, end: 2027-07-09 }
+deadlines:
+  - { kind: abstract,     date: 2026-12-01, time: "17:59", timezone: America/New_York }
+  - { kind: submission,   date: 2026-12-08, time: "17:59", timezone: America/New_York }
+  - { kind: notification, date: 2027-03-16, timezone: America/New_York }
+  - { kind: camera_ready, date: 2027-06-03, timezone: America/New_York }
+links:
+  website: https://www.usenix.org/conference/osdi27
+  cfp: https://www.usenix.org/conference/osdi27/call-for-papers
+sources:
+  - https://www.usenix.org/conference/osdi27/call-for-papers
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Deadlines are 5:59 pm US Eastern time (10:59 pm UTC)."
+  ja: "締切は米国東部時間の 17:59（UTC 22:59）です。"

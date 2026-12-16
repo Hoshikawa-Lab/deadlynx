@@ -1,0 +1,24 @@
+id: fast-2027
+venue: fast
+year: 2027
+location: { city: Renton, country: US, venue: "Hyatt Regency Lake Washington" }
+event: { start: 2027-02-23, end: 2027-02-25 }
+deadlines:
+  - { kind: submission,   cycle: "Spring", date: 2026-03-17, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     cycle: "Spring", date: 2026-05-20, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Spring", date: 2026-06-04, timezone: AoE }
+  - { kind: camera_ready, cycle: "Spring", date: 2026-07-28, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Fall",   date: 2026-09-15, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     cycle: "Fall",   date: 2026-11-19, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Fall",   date: 2026-12-08, timezone: AoE }
+  - { kind: camera_ready, cycle: "Fall",   date: 2027-01-26, time: "23:59", timezone: AoE }
+links:
+  website: https://www.usenix.org/conference/fast27
+  cfp: https://www.usenix.org/conference/fast27/call-for-papers
+sources:
+  - https://www.usenix.org/conference/fast27/call-for-papers
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Author response periods are May 18–20 and Nov 17–19, 2026."
+  ja: "著者回答期間は 2026/5/18〜20 と 11/17〜19 です。"

@@ -1,0 +1,15 @@
+id: codeblue-2027
+venue: codeblue
+year: 2027
+location: { city: Tokyo, country: JP, venue: "TAKANAWA GATEWAY Convention Center" }
+event: { start: 2027-11-30, end: 2027-12-01 }
+deadlines: []
+links:
+  website: https://codeblue.jp/
+sources:
+  - https://codeblue.jp/about/news/20261120-codeblue2026_finish_to_2027/
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "The 2027 call for presentations has not been posted yet."
+  ja: "2027 年の発表募集（CFP）はまだ掲載されていません。"

@@ -1,0 +1,23 @@
+id: esorics-2027
+venue: esorics
+year: 2027
+location: { city: Vienna, country: AT, venue: University of Vienna }
+event: { start: 2027-09-13, end: 2027-09-15 }
+deadlines:
+  - { kind: submission,   cycle: "Winter", date: 2027-01-08, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Winter", date: 2027-03-10, timezone: AoE }
+  - { kind: camera_ready, cycle: "Winter", date: 2027-03-24, timezone: AoE }
+  - { kind: submission,   cycle: "Spring", date: 2027-04-20, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Spring", date: 2027-06-12, timezone: AoE }
+  - { kind: camera_ready, cycle: "Spring", date: 2027-06-26, timezone: AoE }
+links:
+  website: https://www.esorics2027.org/
+  cfp: https://www.esorics2027.org/call-for/papers
+sources:
+  - https://www.esorics2027.org/call-for/papers
+  - https://www.esorics2027.org/attend/location-venue
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Main conference Sep 13-15; workshops Sep 16-17."
+  ja: "本会議は 9/13〜15、ワークショップは 9/16〜17 です。"

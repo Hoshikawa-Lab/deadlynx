@@ -1,0 +1,15 @@
+id: defcon-2027
+venue: defcon
+year: 2027
+location: {}
+event: { start: 2027-08-05, end: 2027-08-08 }
+deadlines: []
+links:
+  website: https://defcon.org/
+sources:
+  - https://defcon.org/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: DEF CON 35。公式サイトには日程だけが出ていて、開催地はまだ書かれていません（例年はラスベガス）。
+  en: DEF CON 35. Only the dates are posted so far; the location is not stated yet (usually Las Vegas).

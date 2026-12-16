@@ -1,14 +1,14 @@
 # 学会タイムテーブル 計画書（セキュリティ分野 v1）
 
 作成日: 2026-12-15  
-仮リポジトリ名: `conf-timetable`
+リポジトリ名: `deadlynx`（Deadlynx = deadline + lynx。締切を鋭く見張る、の意）
 
 ---
 
 ## 1. 目的
 
 - セキュリティ系の学会情報（投稿締切・採否通知・開催期間・開催地）を**自動で集め**、
-- **Notion Calendar のように見やすいタイムテーブル**として Web で公開する。
+- **カレンダーが主役の、見やすいタイムテーブル**として Web で公開する。
 - 研究室メンバーが「次にどこへ出せるか」「いつ何があるか」をひと目でわかるようにする。
 
 ### 成功の基準（v1）
@@ -113,7 +113,7 @@ status: confirmed          # confirmed / estimated（前年から推定）
 
 ---
 
-## 5. Web 画面（Notion Calendar 風）
+## 5. Web 画面
 
 ### 5.1 画面
 
@@ -127,7 +127,8 @@ status: confirmed          # confirmed / estimated（前年から推定）
 
 ### 5.2 デザインの方針
 
-- 余白を広く、線は細く、色は控えめ（Notion Calendar のトーン）。
+- 余白を広く、線は細く、色は控えめ。他社製品の画面構成（サイドバーなど）をなぞらず、独自のデザインにする。
+- 画面はカレンダーだけにする（締切一覧などは別ページ）。過ぎた締切も常に表示する（薄く表示）。
 - 色は**種類で固定**: 投稿締切 = 赤系、通知 = 青系、開催 = 緑系。Tier は濃さで表す。
 - ダークモード対応、キーボード操作（`T` で今日、`←/→` で移動、`M/W/Y` で表示切替）。
 - フィルタ: Tier、タグ、国内/海外、「締切が過ぎたものを隠す」。
@@ -146,7 +147,7 @@ status: confirmed          # confirmed / estimated（前年から推定）
 
 | 役割 | 第一案 | 理由 |
 |---|---|---|
-| サイト | Astro + React（必要な部分だけ） | 静的出力が得意で表示が速い |
+| サイト | 素の HTML / CSS / JS（`site/`）＋ data.json（2026-12-15 に Astro 案から変更） | 画面 1 枚なので枠組み不要。依存が少なく、CSP で外部スクリプトを禁止しやすい。規模が大きくなったら Astro を再検討 |
 | カレンダー表示 | 自作（CSS Grid）＋ date-fns-tz | 既存ライブラリより見た目を細かく作り込める |
 | スタイル | Tailwind CSS | 素早くきれいに揃えられる |
 | 収集スクリプト | TypeScript（Node）＋ cheerio | サイトと同じ言語で揃える |
@@ -160,7 +161,7 @@ status: confirmed          # confirmed / estimated（前年から推定）
 ## 7. リポジトリ構成（案）
 
 ```
-conf-timetable/
+deadlynx/
 ├─ data/
 │  ├─ venues.yaml          # 対象学会の一覧と設定
 │  └─ events/*.yaml        # 学会×年ごとのデータ
@@ -222,7 +223,7 @@ conf-timetable/
 - **Organization に置くための準備**
   - Org の管理者に、リポジトリ作成と GitHub Pages・Actions の有効化を頼む。
   - Actions が PR を作れるように、`GITHUB_TOKEN` の権限（contents / pull-requests の write）を設定する。
-  - 公開 URL は `https://<org>.github.io/conf-timetable/` になる（独自ドメインは後で決めればよい）。
+  - 公開 URL は `https://<org>.github.io/deadlynx/` になる（独自ドメインは後で決めればよい）。
 - **Tier 3 の扱い**
   - Black Hat / DEF CON / CODE BLUE は論文の締切ではなく、**発表募集（CFP）の締切と開催期間**を載せる。画面上では「産業系」タグで区別し、フィルタで隠せるようにする。
   - CSEC 研究会は年に何度も開かれるので、回ごとに 1 件として登録する。

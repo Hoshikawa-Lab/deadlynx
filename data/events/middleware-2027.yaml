@@ -1,0 +1,29 @@
+id: middleware-2027
+venue: middleware
+year: 2027
+location: { city: Kyoto, country: JP }
+event: { start: 2027-12-13, end: 2027-12-17 }
+deadlines:
+  - { kind: abstract,     cycle: "Winter", date: 2026-11-27, timezone: AoE }
+  - { kind: submission,   cycle: "Winter", date: 2026-12-04, timezone: AoE }
+  - { kind: other,        cycle: "Winter", label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-02-02, timezone: AoE }
+  - { kind: rebuttal,     cycle: "Winter", date: 2027-03-07, timezone: AoE }
+  - { kind: notification, cycle: "Winter", date: 2027-03-29, timezone: AoE }
+  - { kind: camera_ready, cycle: "Winter", date: 2027-05-07, timezone: AoE }
+  - { kind: abstract,     cycle: "Summer", date: 2027-05-28, timezone: AoE }
+  - { kind: submission,   cycle: "Summer", date: 2027-06-04, timezone: AoE }
+  - { kind: other,        cycle: "Summer", label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-07-13, timezone: AoE }
+  - { kind: rebuttal,     cycle: "Summer", date: 2027-08-22, timezone: AoE }
+  - { kind: notification, cycle: "Summer", date: 2027-09-13, timezone: AoE }
+  - { kind: camera_ready, cycle: "Summer", date: 2027-10-15, timezone: AoE }
+links:
+  website: https://middleware-conf.github.io/2027
+  cfp: https://middleware-conf.github.io/2027/call-for-papers/
+sources:
+  - https://middleware-conf.github.io/2027
+  - https://middleware-conf.github.io/2027/call-for-papers/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "The site gives no time zone, so AoE is shown. Submission deadlines are firm. Rebuttal periods: Mar 3–7 (Winter) and Aug 18–22 (Summer)."
+  ja: "公式サイトにタイムゾーンの記載がないため AoE として表示しています。投稿締切の延長はありません。反論期間は Winter が 3/3〜7、Summer が 8/18〜22 です。"

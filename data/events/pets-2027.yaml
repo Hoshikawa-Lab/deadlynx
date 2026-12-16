@@ -1,0 +1,28 @@
+id: pets-2027
+venue: pets
+year: 2027
+location: { city: Delft, country: NL }
+event: { start: 2027-07-19, end: 2027-07-24 }
+deadlines:
+  - { kind: submission,   cycle: "Issue 1", date: 2026-05-31, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Issue 1", date: 2026-08-01, time: "23:59", timezone: AoE }
+  - { kind: camera_ready, cycle: "Issue 1", date: 2026-09-15, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Issue 2", date: 2026-08-31, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Issue 2", date: 2026-11-01, time: "23:59", timezone: AoE }
+  - { kind: camera_ready, cycle: "Issue 2", date: 2026-12-15, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Issue 3", date: 2026-11-30, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Issue 3", date: 2027-02-01, time: "23:59", timezone: AoE }
+  - { kind: camera_ready, cycle: "Issue 3", date: 2027-03-15, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Issue 4", date: 2027-02-28, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Issue 4", date: 2027-05-01, time: "23:59", timezone: AoE }
+  - { kind: camera_ready, cycle: "Issue 4", date: 2027-06-15, time: "23:59", timezone: AoE }
+links:
+  website: https://petsymposium.org/
+  cfp: https://www.petsymposium.org/cfp27.php
+sources:
+  - https://www.petsymposium.org/cfp27.php
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Papers are submitted to the PoPETs journal four times a year."
+  ja: "論文誌 PoPETs への投稿で、締切は年 4 回あります。"

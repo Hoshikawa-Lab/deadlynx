@@ -1,0 +1,17 @@
+id: ipsj-hpc-2027
+venue: ipsj-hpc
+year: 2027
+location: { country: JP }
+event: { start: 2027-03-07, end: 2027-03-09 }
+deadlines:
+  - { kind: submission,   label: { en: "Presentation application", ja: "発表申込" }, date: 2027-01-08, time: "23:59", timezone: Asia/Tokyo }
+  - { kind: camera_ready, label: { en: "Manuscript", ja: "原稿" }, date: 2027-02-04, time: "23:59", timezone: Asia/Tokyo }
+links:
+  website: https://www.ipsj.or.jp/kenkyukai/event/hpc208qs20.html
+sources:
+  - https://www.ipsj.or.jp/kenkyukai/event/hpc208qs20.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。ここでは発表申込を受け付けている次の回を表示しています（第 208 回 HPC・第 20 回量子ソフトウェア合同研究発表会。ハイブリッド開催）。
+  en: This committee meets several times a year. Shown here is the next meeting still accepting presentation applications (208th HPC / 20th Quantum Software joint meeting; hybrid).

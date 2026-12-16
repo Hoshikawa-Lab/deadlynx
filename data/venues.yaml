@@ -30,3 +30,445 @@
   tier: 1
   tags: [security]
   website: https://www.ndss-symposium.org/
+
+# ---- Tier 2 ----
+- id: eurosp
+  short: IEEE EuroS&P
+  name:
+    en: IEEE European Symposium on Security and Privacy
+  tier: 2
+  tags: [security]
+
+- id: asiaccs
+  short: ACM AsiaCCS
+  name:
+    en: ACM ASIA Conference on Computer and Communications Security
+  tier: 2
+  tags: [security]
+
+- id: esorics
+  short: ESORICS
+  name:
+    en: European Symposium on Research in Computer Security
+  tier: 2
+  tags: [security]
+
+- id: csf
+  short: IEEE CSF
+  name:
+    en: IEEE Computer Security Foundations Symposium
+  tier: 2
+  tags: [security]
+
+- id: acsac
+  short: ACSAC
+  name:
+    en: Annual Computer Security Applications Conference
+  tier: 2
+  tags: [security]
+  website: https://www.acsac.org/
+
+- id: pets
+  short: PETS
+  name:
+    en: Privacy Enhancing Technologies Symposium
+  tier: 2
+  tags: [security, privacy]
+  website: https://petsymposium.org/
+
+- id: soups
+  short: SOUPS
+  name:
+    en: Symposium on Usable Privacy and Security
+  tier: 2
+  tags: [security, usability]
+
+- id: dimva
+  short: DIMVA
+  name:
+    en: Conference on Detection of Intrusions and Malware & Vulnerability Assessment
+  tier: 2
+  tags: [security]
+
+- id: wisec
+  short: ACM WiSec
+  name:
+    en: ACM Conference on Security and Privacy in Wireless and Mobile Networks
+  tier: 2
+  tags: [security, wireless]
+
+- id: acns
+  short: ACNS
+  name:
+    en: International Conference on Applied Cryptography and Network Security
+  tier: 2
+  tags: [security, crypto]
+
+- id: fc
+  short: FC
+  name:
+    en: Financial Cryptography and Data Security
+  tier: 2
+  tags: [security, crypto]
+
+# ---- Tier 3（国内・産業系） ----
+- id: codeblue
+  short: CODE BLUE
+  name:
+    en: CODE BLUE
+  tier: 3
+  tags: [security, industry]
+  website: https://codeblue.jp/
+
+# ---- Tier 2（暗号: IACR） ----
+- id: eurocrypt
+  short: Eurocrypt
+  name:
+    en: Annual International Conference on the Theory and Applications of Cryptographic Techniques
+  tier: 2
+  tags: [security, crypto]
+  website: https://www.iacr.org/meetings/eurocrypt/
+
+- id: crypto
+  short: CRYPTO
+  name:
+    en: Annual International Cryptology Conference
+  tier: 2
+  tags: [security, crypto]
+  website: https://www.iacr.org/meetings/crypto/
+
+- id: ches
+  short: CHES
+  name:
+    en: Conference on Cryptographic Hardware and Embedded Systems
+  tier: 2
+  tags: [security, crypto]
+  website: https://ches.iacr.org/
+
+# ---- Tier 3（産業系） ----
+- id: blackhat-usa
+  short: Black Hat USA
+  name:
+    en: Black Hat USA
+  tier: 3
+  tags: [security, industry]
+  website: https://www.blackhat.com/
+
+- id: blackhat-asia
+  short: Black Hat Asia
+  name:
+    en: Black Hat Asia
+  tier: 3
+  tags: [security, industry]
+  website: https://www.blackhat.com/asia/
+
+- id: defcon
+  short: DEF CON
+  name:
+    en: DEF CON
+  tier: 3
+  tags: [security, industry]
+  website: https://defcon.org/
+
+# ---- Tier 3（国内研究会） ----
+- id: icss
+  short: ICSS研究会
+  name:
+    en: IEICE Technical Committee on Information and Communication System Security (ICSS)
+    ja: 電子情報通信学会 情報通信システムセキュリティ研究会
+  tier: 3
+  tags: [security, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ICSS
+
+- id: isec
+  short: ISEC研究会
+  name:
+    en: IEICE Technical Committee on Information Security (ISEC)
+    ja: 電子情報通信学会 情報セキュリティ研究会
+  tier: 3
+  tags: [security, crypto, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ISEC
+
+# ======== ネットワーク ========
+# ---- Tier 1 ----
+- id: sigcomm
+  short: ACM SIGCOMM
+  name:
+    en: ACM SIGCOMM Conference
+  tier: 1
+  tags: [network]
+  website: https://www.sigcomm.org/events/sigcomm-conference
+
+- id: nsdi
+  short: NSDI
+  name:
+    en: USENIX Symposium on Networked Systems Design and Implementation
+  tier: 1
+  tags: [network, systems]
+  website: https://www.usenix.org/conferences/byname/178
+
+# ---- Tier 2 ----
+- id: infocom
+  short: IEEE INFOCOM
+  name:
+    en: IEEE International Conference on Computer Communications
+  tier: 2
+  tags: [network]
+  website: https://infocom.info/
+
+- id: imc
+  short: ACM IMC
+  name:
+    en: ACM Internet Measurement Conference
+  tier: 2
+  tags: [network, measurement]
+  website: https://www.sigcomm.org/events/imc-conference
+
+- id: conext
+  short: ACM CoNEXT
+  name:
+    en: ACM International Conference on emerging Networking EXperiments and Technologies
+  tier: 2
+  tags: [network]
+  website: https://www.sigcomm.org/events/conext-conference
+
+- id: mobicom
+  short: ACM MobiCom
+  name:
+    en: ACM Annual International Conference on Mobile Computing and Networking
+  tier: 2
+  tags: [network, wireless]
+  website: https://www.sigmobile.org/mobicom/
+
+# ---- Tier 3（国内研究会） ----
+- id: ieice-in
+  short: IN研究会
+  name:
+    en: IEICE Technical Committee on Information Networks (IN)
+    ja: 電子情報通信学会 情報ネットワーク研究会
+  tier: 3
+  tags: [network, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-IN
+
+- id: ieice-ns
+  short: NS研究会
+  name:
+    en: IEICE Technical Committee on Network Systems (NS)
+    ja: 電子情報通信学会 ネットワークシステム研究会
+  tier: 3
+  tags: [network, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-NS
+
+# ======== システム ========
+# ---- Tier 1 ----
+- id: osdi
+  short: OSDI
+  name:
+    en: USENIX Symposium on Operating Systems Design and Implementation
+  tier: 1
+  tags: [systems, os]
+  website: https://www.usenix.org/conferences/byname/179
+
+# ---- Tier 2 ----
+- id: eurosys
+  short: EuroSys
+  name:
+    en: European Conference on Computer Systems
+  tier: 2
+  tags: [systems, os]
+  website: https://www.eurosys.org/
+
+- id: asplos
+  short: ASPLOS
+  name:
+    en: ACM International Conference on Architectural Support for Programming Languages and Operating Systems
+  tier: 2
+  tags: [systems, architecture]
+  website: https://www.asplos-conference.org/
+
+- id: fast
+  short: FAST
+  name:
+    en: USENIX Conference on File and Storage Technologies
+  tier: 2
+  tags: [systems, storage]
+  website: https://www.usenix.org/conferences/byname/146
+
+- id: isca
+  short: ISCA
+  name:
+    en: ACM/IEEE International Symposium on Computer Architecture
+  tier: 1
+  tags: [systems, architecture]
+  website: https://www.iscaconf.org/
+
+- id: hpca
+  short: HPCA
+  name:
+    en: IEEE International Symposium on High-Performance Computer Architecture
+  tier: 2
+  tags: [systems, architecture]
+  website: https://hpca-conf.org/
+
+- id: sc
+  short: SC
+  name:
+    en: International Conference for High Performance Computing, Networking, Storage, and Analysis
+  tier: 1
+  tags: [systems, hpc]
+  website: https://supercomputing.org/
+
+- id: ppopp
+  short: PPoPP
+  name:
+    en: ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+  tier: 2
+  tags: [systems, hpc]
+  website: https://ppopp27.sigplan.org/
+
+- id: hpdc
+  short: HPDC
+  name:
+    en: ACM International Symposium on High-Performance Parallel and Distributed Computing
+  tier: 2
+  tags: [systems, hpc]
+  website: https://hpdc.org/
+
+- id: ipdps
+  short: IPDPS
+  name:
+    en: IEEE International Parallel & Distributed Processing Symposium
+  tier: 2
+  tags: [systems, hpc]
+  website: https://www.ipdps.org/
+
+- id: atc
+  short: ATC
+  name:
+    en: ACM SIGOPS Annual Technical Conference
+  tier: 2
+  tags: [systems, os]
+  website: https://atc.sigops.org/
+
+- id: middleware
+  short: Middleware
+  name:
+    en: ACM/IFIP International Middleware Conference
+  tier: 2
+  tags: [systems, os]
+  website: https://middleware-conf.github.io/
+
+- id: dsn
+  short: DSN
+  name:
+    en: IEEE/IFIP International Conference on Dependable Systems and Networks
+  tier: 2
+  tags: [systems, dependability]
+  website: https://www.dsn.org/
+
+- id: rtss
+  short: RTSS
+  name:
+    en: IEEE Real-Time Systems Symposium
+  tier: 2
+  tags: [systems, embedded]
+  website: https://www.rtss.org/
+
+# ---- Tier 3（国内研究会） ----
+- id: ipsj-os
+  short: OS研究会
+  name:
+    en: IPSJ Special Interest Group on System Software and Operating Systems (SIGOS)
+    ja: 情報処理学会 システムソフトウェアとオペレーティング・システム研究会
+  tier: 3
+  tags: [systems, os, domestic]
+  website: https://www.sigos.ipsj.or.jp/
+
+- id: ipsj-arc
+  short: ARC研究会
+  name:
+    en: IPSJ Special Interest Group on System Architecture (SIGARC)
+    ja: 情報処理学会 システム・アーキテクチャ研究会
+  tier: 3
+  tags: [systems, architecture, domestic]
+  website: https://sigarc.ipsj.or.jp/
+
+- id: ipsj-hpc
+  short: HPC研究会
+  name:
+    en: IPSJ Special Interest Group on High Performance Computing (SIGHPC)
+    ja: 情報処理学会 ハイパフォーマンスコンピューティング研究会
+  tier: 3
+  tags: [systems, hpc, domestic]
+  website: https://sighpc.ipsj.or.jp/
+
+- id: ipsj-emb
+  short: EMB研究会
+  name:
+    en: IPSJ Special Interest Group on Embedded Systems (SIGEMB)
+    ja: 情報処理学会 組込みシステム研究会
+  tier: 3
+  tags: [systems, embedded, domestic]
+  website: https://www.sigemb.jp/
+
+- id: ieice-cpsy
+  short: CPSY研究会
+  name:
+    en: IEICE Technical Committee on Computer Systems (CPSY)
+    ja: 電子情報通信学会 コンピュータシステム研究会
+  tier: 3
+  tags: [systems, architecture, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-CPSY
+
+# ======== システム: データベース ========
+# ---- Tier 1 ----
+- id: sigmod
+  short: SIGMOD
+  name:
+    en: ACM SIGMOD/PODS International Conference on Management of Data
+  tier: 1
+  tags: [systems, database]
+  website: https://sigmod.org/
+
+- id: vldb
+  short: VLDB
+  name:
+    en: International Conference on Very Large Data Bases
+  tier: 1
+  tags: [systems, database]
+  website: https://www.vldb.org/
+
+- id: icde
+  short: ICDE
+  name:
+    en: IEEE International Conference on Data Engineering
+  tier: 1
+  tags: [systems, database]
+  website: https://icde2027.github.io/
+
+# ---- Tier 2 ----
+- id: edbt
+  short: EDBT/ICDT
+  name:
+    en: International Conference on Extending Database Technology / International Conference on Database Theory
+  tier: 2
+  tags: [systems, database]
+  website: https://edbt.org/
+
+- id: cikm
+  short: CIKM
+  name:
+    en: ACM International Conference on Information and Knowledge Management
+  tier: 2
+  tags: [systems, database]
+  website: https://cikm2027.org/
+
+# ---- Tier 3（国内） ----
+- id: deim
+  short: DEIM
+  name:
+    en: Forum on Data Engineering and Information Management
+    ja: データ工学と情報マネジメントに関するフォーラム
+  tier: 3
+  tags: [systems, database]
+  website: https://pub.confit.atlas.jp/ja/event/deim2027

@@ -1,0 +1,17 @@
+id: acns-2027
+venue: acns
+year: 2027
+location: { city: Egham, country: GB, venue: "Windsor Building, Royal Holloway, University of London" }
+event: { start: 2027-06-28, end: 2027-07-01 }
+deadlines:
+  - { kind: submission,   cycle: "Cycle 1", date: 2026-09-24, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 1", date: 2026-11-26, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 2", date: 2027-01-21, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 2", date: 2027-03-25, timezone: AoE }
+links:
+  website: https://acns2027.isg.rhul.ac.uk/
+  cfp: https://acns2027.isg.rhul.ac.uk/calls/papers
+sources:
+  - https://acns2027.isg.rhul.ac.uk/
+verified_at: 2026-12-15
+status: confirmed

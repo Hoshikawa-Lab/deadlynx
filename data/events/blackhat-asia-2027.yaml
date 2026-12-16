@@ -1,0 +1,12 @@
+id: blackhat-asia-2027
+venue: blackhat-asia
+year: 2027
+location: { city: Singapore, country: SG, venue: "Marina Bay Sands" }
+event: { start: 2027-02-28, end: 2027-03-03 }
+deadlines: []
+links:
+  website: https://www.blackhat.com/asia/
+sources:
+  - https://www.blackhat.com/upcoming.html
+verified_at: 2026-12-16
+status: confirmed

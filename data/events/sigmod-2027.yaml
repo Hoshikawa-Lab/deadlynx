@@ -1,0 +1,31 @@
+id: sigmod-2027
+venue: sigmod
+year: 2027
+location: { city: Huntington Beach, country: US, venue: "Hyatt Regency Huntington Beach Resort and Spa" }
+event: { start: 2027-06-13, end: 2027-06-18 }
+deadlines:
+  - { kind: abstract,     cycle: "Round 1", date: 2026-01-10, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Round 1", date: 2026-01-17, time: "23:59", timezone: AoE }
+  - { kind: abstract,     cycle: "Round 2", date: 2026-04-10, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Round 2", date: 2026-04-17, time: "23:59", timezone: AoE }
+  - { kind: abstract,     cycle: "Round 3", date: 2026-07-10, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Round 3", date: 2026-07-17, time: "23:59", timezone: AoE }
+  - { kind: abstract,     cycle: "Round 4", date: 2026-10-10, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Round 4", date: 2026-10-17, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     cycle: "Round 4", date: 2026-12-17, timezone: AoE }
+  - { kind: notification, cycle: "Round 4", date: 2027-01-19, timezone: AoE }
+  - { kind: other,        cycle: "Round 4", label: { en: "Revised paper due", ja: "改訂版の提出" }, date: 2027-02-19, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Round 4 final", date: 2027-03-12, timezone: AoE }
+  - { kind: abstract,     cycle: "PODS 2", date: 2026-12-03, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "PODS 2", date: 2026-12-10, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Demo", date: 2027-01-11, time: "23:59", timezone: AoE }
+links:
+  website: https://2027.sigmod.org/
+  cfp: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
+sources:
+  - https://2027.sigmod.org/calls_papers_important_dates.shtml
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "SIGMOD has four research rounds a year, each with an author-feedback phase and a revision step. Only the round still in review is shown in full. PODS has two cycles; the Demo deadline was moved earlier to Jan 11."
+  ja: "SIGMOD の研究論文は年 4 回の締切があり、各回に著者フィードバックと改訂のステップがあります。ここでは査読中の Round 4 だけ、締切以外の日程も載せています。PODS は年 2 回です。デモの締切は 1/11 に前倒しされました。"

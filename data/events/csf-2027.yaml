@@ -1,0 +1,19 @@
+id: csf-2027
+venue: csf
+year: 2027
+location: { city: Tokyo, country: JP }
+event: { start: 2027-09-13, end: 2027-09-17 }
+deadlines:
+  - { kind: submission,   cycle: "Summer", date: 2026-08-03, timezone: AoE }
+  - { kind: notification, cycle: "Summer", date: 2026-10-07, timezone: AoE }
+  - { kind: submission,   cycle: "Fall",   date: 2026-10-15, timezone: AoE }
+  - { kind: notification, cycle: "Fall",   date: 2026-12-14, timezone: AoE }
+  - { kind: submission,   cycle: "Winter", date: 2027-01-28, timezone: AoE }
+  - { kind: notification, cycle: "Winter", date: 2027-04-05, timezone: AoE }
+links:
+  website: https://www.ieee-security.org/TC/CSF2027/
+  cfp: https://www.ieee-security.org/TC/CSF2027/cfp.html
+sources:
+  - https://www.ieee-security.org/TC/CSF2027/cfp.html
+verified_at: 2026-12-15
+status: confirmed

@@ -1,0 +1,27 @@
+id: imc-2027
+venue: imc
+year: 2027
+location: { city: Atlanta, country: US }
+event: { start: 2027-10-25, end: 2027-10-29 }
+deadlines:
+  - { kind: abstract,     cycle: "Cycle 1", date: 2026-11-10, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 1", date: 2026-11-17, timezone: AoE }
+  - { kind: other, cycle: "Cycle 1", label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-01-05, timezone: AoE }
+  - { kind: rebuttal,     cycle: "Cycle 1", date: 2027-02-02, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 1", date: 2027-02-25, timezone: AoE }
+  - { kind: camera_ready, cycle: "Cycle 1", date: 2027-04-14, timezone: AoE }
+  - { kind: abstract,     cycle: "Cycle 2", date: 2027-03-31, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 2", date: 2027-04-07, timezone: AoE }
+  - { kind: other, cycle: "Cycle 2", label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-05-19, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 2", date: 2027-07-22, timezone: AoE }
+  - { kind: camera_ready, cycle: "Cycle 2", date: 2027-09-02, timezone: AoE }
+links:
+  website: https://conferences.sigcomm.org/imc/2027/
+  cfp: https://conferences.sigcomm.org/imc/2027/cfp/
+sources:
+  - https://conferences.sigcomm.org/imc/2027/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "The site does not state a time zone; shown as AoE. Rebuttal period for Cycle 1 is Jan 26 – Feb 2. Replicability Track expressions of interest are due Jan 13, 2027."
+  ja: "公式サイトにタイムゾーンの記載がないため AoE として表示しています。Cycle 1 の反論期間は 1/26〜2/2 です。再現性トラックの事前申込は 2027/1/13 締切です。"

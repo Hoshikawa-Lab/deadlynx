@@ -1,0 +1,21 @@
+id: hpca-2027
+venue: hpca
+year: 2027
+location: { city: Salt Lake City, country: US, venue: "Salt Lake Marriott Downtown at City Creek" }
+event: { start: 2027-03-20, end: 2027-03-24 }
+deadlines:
+  - { kind: abstract,     date: 2026-07-24, time: "23:59", timezone: AoE }
+  - { kind: submission,   date: 2026-07-31, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     date: 2026-10-11, timezone: AoE }
+  - { kind: notification, date: 2026-11-06, timezone: AoE }
+links:
+  website: https://conf.researchr.org/home/hpca-2027
+  cfp: https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference
+sources:
+  - https://conf.researchr.org/home/hpca-2027
+  - https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Co-located with CGO, PPoPP and CC 2027. Rebuttal/revision period is Sep 28 – Oct 11, 2026."
+  ja: "CGO・PPoPP・CC 2027 と併催。反論・修正期間は 2026/9/28〜10/11 です。"
