@@ -1,0 +1,16 @@
+id: ipsj-spt-2027
+venue: ipsj-spt
+year: 2027
+location: { country: JP }
+event: { start: 2027-03-01, end: 2027-03-02 }
+deadlines:
+  - { kind: submission, label: { en: "Presentation application", ja: "発表申込" }, date: 2027-01-08, timezone: Asia/Tokyo }
+links:
+  website: https://info.spt.ipsj.or.jp/
+sources:
+  - https://ken.ieice.org/ken/program/index.php?tgid=IPSJ-SPT
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。ここでは発表申込を受け付けている次の回を表示しています（電子情報通信学会 ICSS 研究会と連催。テーマは「セキュリティ，トラスト，一般」）。
+  en: This group meets several times a year. Shown here is the next meeting still accepting presentation applications (held jointly with IEICE ICSS; topics are security, trust and general).

@@ -30,7 +30,7 @@ const I18N = {
     place: "開催地", genre: "分野", type: "種類", search: "会議名で検索", all: "すべて", regionsH: "地域", countriesH: "国・地域", noMatch: "条件に合う学会がありません",
     types: { academic: "学術", industry: "産業系イベント" },
     regions: { asia: "アジア", europe: "ヨーロッパ", americas: "北米・中南米", other: "その他" },
-    tags: { security: "セキュリティ", network: "ネットワーク", measurement: "計測", systems: "システム", database: "データベース", os: "OS・分散", architecture: "アーキテクチャ", storage: "ストレージ", hpc: "HPC・並列", embedded: "組込み・実時間", dependability: "ディペンダビリティ", privacy: "プライバシー", crypto: "暗号", wireless: "無線・モバイル", usability: "ユーザビリティ", industry: "産業系イベント", domestic: "国内研究会" },
+    tags: { security: "セキュリティ", network: "ネットワーク", measurement: "計測", systems: "システム", database: "データベース", os: "OS・分散", architecture: "アーキテクチャ", storage: "ストレージ", hpc: "HPC・並列", embedded: "組込み・実時間", dependability: "ディペンダビリティ", privacy: "プライバシー", crypto: "暗号", wireless: "無線・モバイル", usability: "ユーザビリティ", industry: "産業系イベント", domestic: "国内" },
     noTime: "時刻の指定なし（23:59 として表示）", venueCol: "学会",
     left: (d) => (d === 0 ? "今日" : d > 0 ? `あと ${d} 日` : `${-d} 日前`),
     weekdays: ["日", "月", "火", "水", "木", "金", "土"],
@@ -198,8 +198,9 @@ const fmtLocalDate = (s, withYear) => new Intl.DateTimeFormat(t().locale, { time
 function country(code) {
   try { return new Intl.DisplayNames([t().locale], { type: "region" }).of(code); } catch { return code; }
 }
-/* 国内研究会は年に数回、毎回違う場所で開かれるので開催地を出さない（country は開催地の絞り込みにだけ使う） */
-const hidePlace = (ev) => (venues[ev.venue]?.tags ?? []).includes("domestic");
+/* 国内研究会は年に数回、毎回違う場所で開かれるので開催地を出さない（country は開催地の絞り込みにだけ使う）。
+   年 1 回のシンポジウムなど、都市まで書いてある国内イベントは開催地を出す */
+const hidePlace = (ev) => (venues[ev.venue]?.tags ?? []).includes("domestic") && !ev.location?.city;
 function placeText(ev) {
   const l = ev.location;
   if (!l || hidePlace(ev)) return null;
