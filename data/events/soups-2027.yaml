@@ -1,0 +1,15 @@
+id: soups-2027
+venue: soups
+year: 2027
+location: { city: Denver, country: US, venue: "Hyatt Regency Denver at Colorado Convention Center" }
+event: { start: 2027-08-08, end: 2027-08-10 }
+deadlines: []
+links:
+  website: https://www.usenix.org/conference/soups2027
+sources:
+  - https://www.usenix.org/conference/soups2027
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Co-located with USENIX Security '27. Deadlines are not posted yet."
+  ja: "USENIX Security '27 と同時開催です。締切は未掲載です。"

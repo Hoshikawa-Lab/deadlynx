@@ -1,0 +1,24 @@
+id: nsdi-2027
+venue: nsdi
+year: 2027
+location: { city: Providence, country: US }
+event: { start: 2027-05-11, end: 2027-05-13 }
+deadlines:
+  - { kind: abstract,     cycle: "Spring", date: 2026-04-16, time: "23:59", timezone: America/New_York }
+  - { kind: submission,   cycle: "Spring", date: 2026-04-23, time: "23:59", timezone: America/New_York }
+  - { kind: notification, cycle: "Spring", date: 2026-07-23, timezone: America/New_York }
+  - { kind: camera_ready, cycle: "Spring", date: 2026-10-20, timezone: America/New_York }
+  - { kind: abstract,     cycle: "Fall",   date: 2026-09-10, time: "23:59", timezone: America/New_York }
+  - { kind: submission,   cycle: "Fall",   date: 2026-09-17, time: "23:59", timezone: America/New_York }
+  - { kind: notification, cycle: "Fall",   date: 2026-12-08, timezone: America/New_York }
+  - { kind: camera_ready, cycle: "Fall",   date: 2027-03-04, timezone: America/New_York }
+links:
+  website: https://www.usenix.org/conference/nsdi27
+  cfp: https://www.usenix.org/conference/nsdi27/call-for-papers
+sources:
+  - https://www.usenix.org/conference/nsdi27/call-for-papers
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Deadlines are 11:59 pm US Eastern time. Titles and abstracts are due one week before full papers."
+  ja: "締切は米国東部時間の 23:59 です。全文の 1 週間前までに題目と要旨の登録が必要です。"

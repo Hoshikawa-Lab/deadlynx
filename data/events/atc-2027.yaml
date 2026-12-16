@@ -1,0 +1,21 @@
+id: atc-2027
+venue: atc
+year: 2027
+location: { city: Rennes, country: FR, venue: "Le Couvent des Jacobins" }
+event: { start: 2027-06-28, end: 2027-07-01 }
+deadlines:
+  - { kind: submission,   date: 2027-01-19, timezone: AoE }
+  - { kind: rebuttal,     date: 2027-04-05, time: "23:59", timezone: AoE }
+  - { kind: notification, date: 2027-04-27, timezone: AoE }
+  - { kind: camera_ready, date: 2027-05-28, timezone: AoE }
+links:
+  website: https://atc.sigops.org/2027/
+  cfp: https://atc.sigops.org/2027/call-for-papers/
+sources:
+  - https://atc.sigops.org/2027/
+  - https://atc.sigops.org/2027/call-for-papers/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Run by ACM SIGOPS since USENIX ATC ended in 2025. No deadline extensions. Each author may submit at most 2 papers. Author response period is Apr 3–5 (72 hours)."
+  ja: "USENIX ATC が 2025 年で終了したため、ACM SIGOPS が引き継いだ学会です。投稿締切の延長はありません。著者 1 人あたり 2 本まで投稿できます。著者回答期間は 4/3〜5（72 時間）です。"

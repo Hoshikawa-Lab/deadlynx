@@ -1,0 +1,20 @@
+id: ppopp-2027
+venue: ppopp
+year: 2027
+location: { city: Salt Lake City, country: US, venue: "Salt Lake Marriott Downtown at City Creek" }
+event: { start: 2027-03-20, end: 2027-03-24 }
+deadlines:
+  - { kind: submission,   date: 2026-08-03, timezone: AoE }
+  - { kind: rebuttal,     date: 2026-10-15, timezone: AoE }
+  - { kind: notification, date: 2026-10-26, timezone: AoE }
+  - { kind: camera_ready, date: 2026-12-18, timezone: AoE }
+links:
+  website: https://ppopp27.sigplan.org/
+  cfp: https://ppopp27.sigplan.org/track/PPoPP-2027-papers
+sources:
+  - https://ppopp27.sigplan.org/track/PPoPP-2027-papers
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Co-located with HPCA, CGO and CC 2027. The author response period is Oct 13–15 in the dates table (the CFP text says Oct 6–8)."
+  ja: "HPCA・CGO・CC 2027 と併催。著者回答期間は日程表では 10/13〜15 です（本文には 10/6〜8 とあり、公式ページ内で食い違っています）。"

@@ -1,0 +1,23 @@
+id: wisec-2027
+venue: wisec
+year: 2027
+location: { city: Singapore, country: SG }
+event: { start: 2027-06-29, end: 2027-07-02 }
+deadlines:
+  - { kind: submission,   cycle: "Cycle 1", date: 2026-11-30, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 1", date: 2027-01-11, timezone: AoE }
+  - { kind: camera_ready, cycle: "Cycle 1", date: 2027-02-01, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 2", date: 2027-02-15, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 2", date: 2027-04-12, timezone: AoE }
+  - { kind: camera_ready, cycle: "Cycle 2", date: 2027-05-03, timezone: AoE }
+links:
+  website: https://ntu-dtc.github.io/wisec2027/
+  cfp: https://ntu-dtc.github.io/wisec2027/call-for-papers/
+sources:
+  - https://ntu-dtc.github.io/wisec2027/call-for-papers/
+  - https://ntu-dtc.github.io/wisec2027/
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Venue to be determined."
+  ja: "会場は未定です。"

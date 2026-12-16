@@ -1,0 +1,23 @@
+id: dsn-2027
+venue: dsn
+year: 2027
+location: { city: Berlin, country: DE, venue: "Tagungswerk" }
+event: { start: 2027-06-22, end: 2027-06-25 }
+deadlines:
+  - { kind: abstract,     date: 2026-11-25, timezone: AoE }
+  - { kind: submission,   date: 2026-12-02, timezone: AoE }
+  - { kind: other,        label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-01-26, timezone: AoE }
+  - { kind: rebuttal,     date: 2027-02-26, timezone: AoE }
+  - { kind: notification, date: 2027-03-18, timezone: AoE }
+  - { kind: camera_ready, date: 2027-04-24, timezone: AoE }
+links:
+  website: https://dsn2027-berlin.github.io/
+  cfp: https://dsn2027-berlin.github.io/call-for-contributions/
+sources:
+  - https://dsn2027-berlin.github.io/important-dates/
+  - https://dsn2027-berlin.github.io/call-for-contributions/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Research track dates. Rebuttal & revision period is Feb 12–26. The Industry and Disrupt tracks have later deadlines."
+  ja: "Research トラックの日程です。反論・修正期間は 2/12〜26 です。Industry と Disrupt トラックは、これより後に締切があります。"

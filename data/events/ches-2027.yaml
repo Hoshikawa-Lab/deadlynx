@@ -1,0 +1,17 @@
+id: ches-2027
+venue: ches
+year: 2027
+location: { city: Cancún, country: MX }
+event: { start: 2027-09-06, end: 2027-09-09 }
+deadlines:
+  - { kind: submission, cycle: "Issue 3", date: 2027-02-15, timezone: AoE }
+links:
+  website: https://ches.iacr.org/2027/
+  cfp: https://ches.iacr.org/2027/callforpapers.php
+sources:
+  - https://ches.iacr.org/2027/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 論文は TCHES 誌に投稿します。2027 年は Issue 3（2/15）が最後の通常締切で、Issue 4 は取りやめになりました。締切の時刻は公式に記載がありません。
+  en: Papers go to the TCHES journal. Issue 3 (Feb 15) is the last regular deadline for 2027; Issue 4 was cancelled. No deadline time is stated.

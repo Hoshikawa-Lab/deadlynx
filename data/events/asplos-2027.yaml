@@ -1,0 +1,22 @@
+id: asplos-2027
+venue: asplos
+year: 2027
+location: { city: Heraklion, country: GR }
+event: { start: 2027-04-11, end: 2027-04-15 }
+deadlines:
+  - { kind: submission,   cycle: "April",     date: 2026-04-15, timezone: AoE }
+  - { kind: rebuttal,     cycle: "April",     date: 2026-07-09, timezone: AoE }
+  - { kind: notification, cycle: "April",     date: 2026-07-27, timezone: AoE }
+  - { kind: submission,   cycle: "September", date: 2026-09-09, timezone: AoE }
+  - { kind: rebuttal,     cycle: "September", date: 2026-12-04, timezone: AoE }
+  - { kind: notification, cycle: "September", date: 2026-12-21, timezone: AoE }
+links:
+  website: https://www.asplos-conference.org/asplos2027/
+  cfp: https://www.asplos-conference.org/asplos2027/cfp/
+sources:
+  - https://www.asplos-conference.org/asplos2027/cfp/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Held in Heraklion, Crete. Author response periods are Jul 6–9 and Dec 1–4, 2026."
+  ja: "クレタ島イラクリオンで開催。著者回答期間は 2026/7/6〜9 と 12/1〜4 です。"

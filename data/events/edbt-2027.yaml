@@ -1,0 +1,27 @@
+id: edbt-2027
+venue: edbt
+year: 2027
+location: { city: Lille, country: FR }
+event: { start: 2027-04-06, end: 2027-04-09 }
+deadlines:
+  - { kind: submission,   cycle: "EDBT 1", date: 2026-02-04, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: submission,   cycle: "EDBT 2", date: 2026-06-10, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: submission,   cycle: "EDBT 3", date: 2026-10-07, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: other,        cycle: "EDBT 3", label: { en: "Revised paper due", ja: "改訂版の提出" }, date: 2027-01-04, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: notification, cycle: "EDBT 3", date: 2027-01-27, timezone: America/Los_Angeles }
+  - { kind: camera_ready, cycle: "EDBT 3", date: 2027-02-10, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: abstract,     cycle: "ICDT 1", date: 2026-03-03, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "ICDT 1", date: 2026-03-10, time: "23:59", timezone: AoE }
+  - { kind: abstract,     cycle: "ICDT 2", date: 2026-09-03, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "ICDT 2", date: 2026-09-10, time: "23:59", timezone: AoE }
+links:
+  website: https://edbticdt2027.github.io/
+  cfp: https://edbticdt2027.github.io/contents/EDBT_CFP.html
+sources:
+  - https://edbticdt2027.github.io/contents/EDBT_CFP.html
+  - https://edbticdt2027.github.io/contents/ICDT_CFP.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Joint EDBT/ICDT conference. EDBT has three cycles (5 p.m. PST) and ICDT two (AoE). Only cycle 3 of EDBT is shown in full."
+  ja: "EDBT と ICDT の合同開催です。EDBT は年 3 回（太平洋標準時 17:00）、ICDT は年 2 回（AoE）の締切があります。EDBT は査読中の 3 回目だけ、締切以外の日程も載せています。"

@@ -1,0 +1,15 @@
+id: acsac-2027
+venue: acsac
+year: 2027
+location: { city: Los Angeles, country: US }
+event: { start: 2027-12-06, end: 2027-12-10 }
+deadlines: []
+links:
+  website: https://www.acsac.org/
+sources:
+  - https://www.acsac.org/
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Only the dates and city are announced; the 2027 CFP is not posted yet."
+  ja: "開催日と開催地のみ発表されています。2027 年の CFP は未掲載です。"

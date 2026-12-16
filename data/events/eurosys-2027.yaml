@@ -1,0 +1,27 @@
+id: eurosys-2027
+venue: eurosys
+year: 2027
+location: { city: Rabat, country: MA }
+event: { start: 2027-04-19, end: 2027-04-22 }
+deadlines:
+  - { kind: abstract,     cycle: "Spring", date: 2026-05-07, timezone: AoE }
+  - { kind: submission,   cycle: "Spring", date: 2026-05-14, timezone: AoE }
+  - { kind: rebuttal,     cycle: "Spring", date: 2026-07-31, timezone: AoE }
+  - { kind: notification, cycle: "Spring", date: 2026-08-21, timezone: AoE }
+  - { kind: camera_ready, cycle: "Spring", date: 2026-09-25, timezone: AoE }
+  - { kind: abstract,     cycle: "Fall",   date: 2026-09-17, timezone: AoE }
+  - { kind: submission,   cycle: "Fall",   date: 2026-09-24, timezone: AoE }
+  - { kind: rebuttal,     cycle: "Fall",   date: 2027-01-08, timezone: AoE }
+  - { kind: notification, cycle: "Fall",   date: 2027-01-29, timezone: AoE }
+  - { kind: camera_ready, cycle: "Fall",   date: 2027-03-05, timezone: AoE }
+links:
+  website: https://2027.eurosys.org/
+  cfp: https://2027.eurosys.org/cfp.html
+sources:
+  - https://2027.eurosys.org/
+  - https://2027.eurosys.org/cfp.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Workshops are on April 19. Fall-cycle reviews are released on Jan 6, 2027, with author responses due Jan 8."
+  ja: "ワークショップは 4/19 です。Fall の査読結果は 2027/1/6 に公開され、著者の回答は 1/8 締切です。"

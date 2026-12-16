@@ -1,0 +1,23 @@
+id: isca-2027
+venue: isca
+year: 2027
+location: { city: Atlanta, country: US }
+event: { start: 2027-06-05, end: 2027-06-09 }
+deadlines:
+  - { kind: abstract,     cycle: "Main",     date: 2026-11-09, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Main",     date: 2026-11-16, time: "23:59", timezone: AoE }
+  - { kind: abstract,     cycle: "Industry", date: 2026-12-06, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Industry", date: 2026-12-13, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     cycle: "Industry", date: 2027-02-26, timezone: AoE }
+  - { kind: rebuttal,     cycle: "Main",     date: 2027-03-08, timezone: AoE }
+  - { kind: notification, date: 2027-03-26, timezone: AoE }
+links:
+  website: https://www.iscaconf.org/isca2027/
+  cfp: https://www.iscaconf.org/isca2027/submit/callforpapers.php
+sources:
+  - https://www.iscaconf.org/isca2027/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Co-located with FCRC. Rebuttal periods: Feb 16 – Mar 8 (main) and Feb 15–26 (industry track)."
+  ja: "FCRC と併催。反論期間はメイン 2/16〜3/8、Industry トラック 2/15〜26 です。"

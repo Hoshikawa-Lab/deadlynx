@@ -1,0 +1,22 @@
+id: dimva-2027
+venue: dimva
+year: 2027
+location: { city: Enschede, country: NL, venue: "U Park Hotel, University of Twente campus" }
+event: { start: 2027-06-30, end: 2027-07-02 }
+deadlines:
+  - { kind: abstract,     cycle: "Cycle 1", date: 2026-12-03, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 1", date: 2026-12-10, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 1", date: 2027-01-28, timezone: AoE }
+  - { kind: abstract,     cycle: "Cycle 2", date: 2027-02-11, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 2", date: 2027-02-18, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 2", date: 2027-04-08, timezone: AoE }
+  - { kind: camera_ready, date: 2027-05-27, timezone: AoE }
+links:
+  website: https://www.dimva.org/dimva2027/
+sources:
+  - https://www.dimva.org/dimva2027/
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "Abstract registration is mandatory in each cycle."
+  ja: "各サイクルとも論文登録が必須です。"

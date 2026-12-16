@@ -1,0 +1,19 @@
+id: deim-2027
+venue: deim
+year: 2027
+location: { city: Kumamoto, country: JP, venue: "熊本城ホール" }
+event: { start: 2027-02-26, end: 2027-03-03 }
+deadlines:
+  - { kind: abstract,     label: { en: "Submission application", ja: "論文投稿申込" }, date: 2026-12-16, timezone: Asia/Tokyo }
+  - { kind: submission,   label: { en: "First draft", ja: "論文第一稿" }, date: 2027-01-08, timezone: Asia/Tokyo }
+  - { kind: camera_ready, label: { en: "Proceedings paper", ja: "予稿集論文" }, date: 2027-02-10, timezone: Asia/Tokyo }
+links:
+  website: https://pub.confit.atlas.jp/ja/event/deim2027
+  cfp: https://pub.confit.atlas.jp/ja/event/deim2027/content/callforpaper
+sources:
+  - https://pub.confit.atlas.jp/ja/event/deim2027
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Online on Feb 26–27, onsite in Kumamoto on Mar 1–3. Final papers are due Mar 17. Co-sponsored by IPSJ SIG DBS."
+  ja: "2/26〜27 はオンライン、3/1〜3 は熊本での現地開催です。最終論文の締切は 3/17 です。情報処理学会 DBS 研究会も共催しています。"

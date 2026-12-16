@@ -1,0 +1,21 @@
+id: crypto-2027
+venue: crypto
+year: 2027
+location: { city: Santa Barbara, country: US, venue: "University of California, Santa Barbara" }
+event: { start: 2027-08-16, end: 2027-08-19 }
+deadlines:
+  - { kind: abstract,     date: 2027-02-04, time: "23:59", timezone: AoE }
+  - { kind: submission,   date: 2027-02-11, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     label: { en: "First-round notification", ja: "一次結果通知" }, date: 2027-03-28, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     label: { en: "Rebuttal deadline", ja: "反論締切" }, date: 2027-04-04, time: "23:59", timezone: AoE }
+  - { kind: notification, date: 2027-05-07, time: "23:59", timezone: AoE }
+  - { kind: camera_ready, date: 2027-06-08, time: "23:59", timezone: AoE }
+links:
+  website: https://crypto.iacr.org/2027/
+sources:
+  - https://crypto.iacr.org/2027/
+verified_at: 2026-12-16
+status: estimated
+note:
+  ja: 開始日 8/16 は公式発表済み。終了日は未発表のため例年どおり 4 日間と仮置きしています。
+  en: The start date (Aug 16) is official. The end date is not announced yet; a 4-day run is assumed.

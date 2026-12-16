@@ -1,0 +1,20 @@
+id: mobicom-2027
+venue: mobicom
+year: 2027
+location: { city: Athens, country: GR }
+event: { start: 2027-10-18, end: 2027-10-22 }
+deadlines:
+  - { kind: abstract,     cycle: "Summer", date: 2026-08-26, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Summer", date: 2026-09-02, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     cycle: "Summer", date: 2026-11-06, timezone: AoE }
+  - { kind: notification, cycle: "Summer", date: 2026-11-19, timezone: AoE }
+links:
+  website: https://www.sigmobile.org/mobicom/2027/
+  cfp: https://www.sigmobile.org/mobicom/2027/cfp.html
+sources:
+  - https://www.sigmobile.org/mobicom/2027/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Winter deadlines have not been announced yet. Summer rebuttal period is Nov 3–6, 2026."
+  ja: "Winter の締切はまだ発表されていません。Summer の反論期間は 2026/11/3〜6 です。"

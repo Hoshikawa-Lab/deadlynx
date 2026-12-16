@@ -1,0 +1,18 @@
+id: sigcomm-2027
+venue: sigcomm
+year: 2027
+location: { city: Bangkok, country: TH, venue: "Queen Sirikit National Convention Center" }
+event: { start: 2027-08-08, end: 2027-08-12 }
+deadlines:
+  - { kind: submission, date: 2027-02-02, timezone: AoE }
+links:
+  website: https://conferences.sigcomm.org/sigcomm/2027/
+  cfp: https://conferences.sigcomm.org/sigcomm/2027/cfp/
+sources:
+  - https://conferences.sigcomm.org/sigcomm/2027/
+  - https://conferences.sigcomm.org/sigcomm/2027/submission/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Hard deadline with no extensions. Papers are published in PACMNET; from 2027 there is also a journal-only option for papers needing major revisions."
+  ja: "締切の延長はありません。論文は PACMNET に掲載されます。2027 年から、大幅な修正が必要な論文には論文誌のみで出版する選択肢もあります。"

@@ -1,0 +1,16 @@
+id: ieice-in-2027
+venue: ieice-in
+year: 2027
+location: { country: JP }
+event: { start: 2027-03-04, end: 2027-03-05 }
+deadlines:
+  - { kind: submission, label: { en: "Presentation application", ja: "発表申込" }, date: 2027-01-08, timezone: Asia/Tokyo }
+links:
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-IN
+sources:
+  - https://ken.ieice.org/ken/program/index.php?tgid=IEICE-IN
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。ここでは発表申込を受け付けている次の回を表示しています（NS 研究会と併催。テーマは「一般」）。
+  en: This committee meets several times a year. Shown here is the next meeting still accepting presentation applications (held jointly with IEICE NS; topic is general).

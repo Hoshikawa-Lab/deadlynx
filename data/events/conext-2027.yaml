@@ -1,0 +1,23 @@
+id: conext-2027
+venue: conext
+year: 2027
+location: { city: Rio de Janeiro, country: BR }
+event: { start: 2027-12-06, end: 2027-12-09 }
+deadlines:
+  - { kind: abstract,     cycle: "December", date: 2026-11-27, timezone: AoE }
+  - { kind: submission,   cycle: "December", date: 2026-12-04, timezone: AoE }
+  - { kind: notification, cycle: "December", date: 2027-03-31, timezone: AoE }
+  - { kind: camera_ready, cycle: "December", date: 2027-04-30, timezone: AoE }
+  - { kind: abstract,     cycle: "June",     date: 2027-05-28, timezone: AoE }
+  - { kind: submission,   cycle: "June",     date: 2027-06-04, timezone: AoE }
+  - { kind: notification, cycle: "June",     date: 2027-09-10, timezone: AoE }
+  - { kind: camera_ready, cycle: "June",     date: 2027-10-11, timezone: AoE }
+links:
+  website: https://conferences.sigcomm.org/co-next/2027/
+sources:
+  - https://conferences.sigcomm.org/co-next/2027/
+verified_at: 2026-12-16
+status: estimated
+note:
+  en: "Conference dates are marked “to be confirmed” on the official site. Papers are published in PACMNET."
+  ja: "開催日は公式サイトで「未確定」とされています。論文は PACMNET に掲載されます。"

@@ -1,0 +1,20 @@
+id: fc-2027
+venue: fc
+year: 2027
+location: { country: BB, venue: "Accra Beach Hotel & Spa" }
+event: { start: 2027-02-08, end: 2027-02-12 }
+deadlines:
+  - { kind: submission,   date: 2026-09-24, time: "23:59", timezone: AoE }
+  - { kind: notification, date: 2026-11-12, timezone: AoE }
+  - { kind: camera_ready, date: 2026-12-22, timezone: AoE }
+links:
+  website: https://fc27.ifca.ai/
+  cfp: https://fc27.ifca.ai/cfp.html
+sources:
+  - https://fc27.ifca.ai/
+  - https://fc27.ifca.ai/cfp.html
+verified_at: 2026-12-15
+status: confirmed
+note:
+  en: "The official site says this preliminary information is subject to change. Camera-ready = final pre-proceedings papers."
+  ja: "公式サイトでは「暫定情報で変更の可能性あり」とされています。最終原稿はプレプロシーディングス用の原稿です。"

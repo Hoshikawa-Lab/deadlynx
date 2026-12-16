@@ -1,0 +1,22 @@
+id: icde-2027
+venue: icde
+year: 2027
+location: { city: Copenhagen, country: DK }
+event: { start: 2027-05-17, end: 2027-05-21 }
+deadlines:
+  - { kind: submission,   cycle: "Round 1", date: 2026-06-11, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: notification, cycle: "Round 1", date: 2026-09-10, timezone: America/Los_Angeles }
+  - { kind: submission,   cycle: "Round 2", date: 2026-11-11, time: "17:00", timezone: America/Los_Angeles }
+  - { kind: rebuttal,     cycle: "Round 2", date: 2027-01-15, timezone: America/Los_Angeles }
+  - { kind: notification, cycle: "Round 2", date: 2027-02-10, timezone: America/Los_Angeles }
+  - { kind: camera_ready, cycle: "Round 2", date: 2027-03-10, time: "17:00", timezone: America/Los_Angeles }
+links:
+  website: https://icde2027.github.io/
+  cfp: https://icde2027.github.io/cf-research-papers.html
+sources:
+  - https://icde2027.github.io/cf-research-papers.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  en: "Two rounds, each ending in accept or reject (no revision). Papers rejected in Round 1 cannot be resubmitted in Round 2. Round 2 rebuttal is Jan 8–15; notification dates are approximate."
+  ja: "締切は 2 回で、どちらも採録か不採録で終わります（改訂なし）。Round 1 で不採録の論文は Round 2 に再投稿できません。Round 2 の反論期間は 1/8〜15 で、採否通知の日付は目安です。"

@@ -5,3 +5,8 @@ dist/
 .env.*
 !.env.example
 .DS_Store
+
+# 公式ページ本文のスナップショット（他者の文章なので公開しない。Actions ではキャッシュに置く）
+data/watch/pages/
+# ローカルの開発ツールの設定
+.claude/
