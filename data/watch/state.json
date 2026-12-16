@@ -238,26 +238,26 @@
     "events": [
       "hpca-2027"
     ],
-    "hash": "141236326d1923769a1949a4c2820b992ff45639e3914034a6bc188c6c51c62e",
+    "hash": "7e79e8bb7a611a64e9f10eb2049f805f39b873547f9bde12b07e1fb738a3f010",
     "hv": 2,
     "status": "ok",
     "http": 200,
     "chars": 2783,
     "first_seen": "2026-12-16T08:11:13.331Z",
-    "last_changed": "2026-12-16T09:20:04.004Z"
+    "last_changed": "2026-12-16T09:41:16.441Z"
   },
   "conf-researchr-org-track-hpca-2027-hpca-2027-main-conference-dfbb1908": {
     "url": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference",
     "events": [
       "hpca-2027"
     ],
-    "hash": "58bf18790a2a4735667cba61d81e68b7388dbeb1a586fe622d6200a31dbeac0d",
+    "hash": "0c0f50c8448442030dc68484b115a35190d30bc19029cf2afb82a56db0d16fa7",
     "hv": 2,
     "status": "ok",
     "http": 200,
     "chars": 99566,
     "first_seen": "2026-12-16T08:11:13.331Z",
-    "last_changed": "2026-12-16T09:20:04.004Z"
+    "last_changed": "2026-12-16T09:41:16.441Z"
   },
   "conferences-sigcomm-org-co-next-2027-8f0eae65": {
     "url": "https://conferences.sigcomm.org/co-next/2027/",
@@ -357,7 +357,7 @@
     ],
     "hash": null,
     "status": "error",
-    "error": "アクセスを拒否されました（ECONNRESET。ボット対策の可能性）",
+    "error": "UND_ERR_SOCKET",
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": null,
     "error_since": "2026-12-16T07:59:53.365Z"
@@ -576,12 +576,13 @@
       "ieice-cpsy-2027"
     ],
     "hash": "5fde81fdff660b2ef506cab57f6017539029948bca1d6f70caae3def198b0491",
-    "hv": 2,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 3234,
     "first_seen": "2026-12-16T08:11:13.331Z",
-    "last_changed": "2026-12-16T08:11:13.331Z"
+    "last_changed": "2026-12-16T08:11:13.331Z",
+    "error_since": "2026-12-16T09:41:16.441Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-ICSS-eb5bb536": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ICSS",
@@ -589,12 +590,13 @@
       "icss-2027"
     ],
     "hash": "6d0cff51502b6e4df0f3195a60d17b4c77c717b2a4d0984e184a283885543db2",
-    "hv": 2,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 2775,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-16T07:58:32.136Z",
+    "error_since": "2026-12-16T09:41:16.441Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-IN-d514dfb6": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-IN",
@@ -602,12 +604,13 @@
       "ieice-in-2027"
     ],
     "hash": "ff7e9a20a00eb526f3588c7237c747c1cef7bd24323c157915dbc34d654620a5",
-    "hv": 2,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 3130,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-16T07:58:32.136Z",
+    "error_since": "2026-12-16T09:41:16.441Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-ISEC-b1b6b941": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ISEC",
@@ -615,12 +618,13 @@
       "isec-2027"
     ],
     "hash": "6697d8149060ce7300b237d3a052da5345154148d22092c3ede6bae4c8b4b0d8",
-    "hv": 2,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 2608,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-16T07:58:32.136Z",
+    "error_since": "2026-12-16T09:41:16.441Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-NS-ff867b62": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-NS",
@@ -628,12 +632,13 @@
       "ieice-ns-2027"
     ],
     "hash": "2e94afab9258998a8789026fc5f037b4ed753664c3506439406f7c08db8dc247",
-    "hv": 2,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 4679,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-16T07:58:32.136Z",
+    "error_since": "2026-12-16T09:41:16.441Z"
   },
   "middleware-conf-github-io-2027-605e71e5": {
     "url": "https://middleware-conf.github.io/2027",
@@ -705,26 +710,26 @@
     "events": [
       "ppopp-2027"
     ],
-    "hash": "24906cb24ba94405b91dabe1475dd6023c75a9e2301869af32050488816e8559",
+    "hash": "db82e3f7043463cd652a3ce99ca97558190f80bb0389a6d56874fbfda99083dd",
     "hv": 2,
     "status": "ok",
     "http": 200,
     "chars": 5042,
     "first_seen": "2026-12-16T08:11:13.331Z",
-    "last_changed": "2026-12-16T09:20:04.004Z"
+    "last_changed": "2026-12-16T09:41:16.441Z"
   },
   "ppopp27-sigplan-org-track-PPoPP-2027-papers-f26f5237": {
     "url": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers",
     "events": [
       "ppopp-2027"
     ],
-    "hash": "60b7cdca3d475d0daf1d6a8ee869fab8823f26d95017b29072ae90a73a26c0e4",
+    "hash": "c2ec6f82aba948497d41f2479c8acb8006bca5e16603518446aa1e932bde88ab",
     "hv": 2,
     "status": "ok",
     "http": 200,
     "chars": 19298,
     "first_seen": "2026-12-16T08:11:13.331Z",
-    "last_changed": "2026-12-16T09:20:04.004Z"
+    "last_changed": "2026-12-16T09:41:16.441Z"
   },
   "pub-confit-atlas-jp-ja-event-deim2027-a930ade9": {
     "url": "https://pub.confit.atlas.jp/ja/event/deim2027",
