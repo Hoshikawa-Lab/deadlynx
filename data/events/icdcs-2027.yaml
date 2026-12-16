@@ -1,0 +1,21 @@
+id: icdcs-2027
+venue: icdcs
+year: 2027
+location: { city: Melbourne, country: AU }
+event: { start: 2027-07-05, end: 2027-07-08 }
+deadlines:
+  - { kind: abstract,     date: 2027-01-06, timezone: AoE }
+  - { kind: submission,   date: 2027-01-13, timezone: AoE }
+  - { kind: other,        label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-03-11, timezone: AoE }
+  - { kind: notification, date: 2027-04-18, timezone: AoE }
+  - { kind: camera_ready, date: 2027-05-05, timezone: AoE }
+links:
+  website: https://icdcs2027.icdcs.org/
+  cfp: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+sources:
+  - https://icdcs2027.icdcs.org/calls/call-for-research-papers/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 要旨と論文の締切は延長しないと明記されています。
+  en: The abstract and paper deadlines are stated as having no extension.

@@ -1,0 +1,15 @@
+id: emsoft-2027
+venue: emsoft
+year: 2027
+location: { city: Long Beach, country: US }
+event: { start: 2027-10-10, end: 2027-10-15 }
+deadlines: []
+links:
+  website: https://esweek.org/emsoft/
+sources:
+  - https://esweek.org/emsoft/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: ESWEEK 2027 の一部として開かれます。日程は ESWEEK 全体のものです。2027 年の締切はまだ発表されていません（2026 年は論文締切が 3/30 でした）。
+  en: Part of ESWEEK 2027; the dates are those of the whole week. 2027 deadlines are not announced yet (in 2026 papers were due Mar 30).

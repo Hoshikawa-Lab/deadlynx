@@ -1,0 +1,15 @@
+id: euro-par-2027
+venue: euro-par
+year: 2027
+location: { city: Groningen, country: NL }
+event: { start: 2027-08-23, end: 2027-08-27 }
+deadlines: []
+links:
+  website: https://2027.euro-par.org/
+sources:
+  - https://2027.euro-par.org/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 締切はまだ発表されていません。
+  en: Deadlines are not announced yet.

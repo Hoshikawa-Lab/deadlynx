@@ -1,0 +1,17 @@
+id: pkc-2027
+venue: pkc
+year: 2027
+location: { city: Taipei, country: TW }
+event: { start: 2027-03-01, end: 2027-03-04 }
+deadlines:
+  - { kind: submission,   date: 2026-08-16, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     label: { en: "First-round notification", ja: "一次結果通知" }, date: 2026-10-09, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     label: { en: "Rebuttal deadline", ja: "反論締切" }, date: 2026-10-16, time: "23:59", timezone: AoE }
+  - { kind: notification, date: 2026-11-26, time: "23:59", timezone: AoE }
+  - { kind: camera_ready, date: 2026-12-17, time: "23:59", timezone: AoE }
+links:
+  website: https://pkc.iacr.org/2027/
+sources:
+  - https://pkc.iacr.org/2027/
+verified_at: 2026-12-16
+status: confirmed

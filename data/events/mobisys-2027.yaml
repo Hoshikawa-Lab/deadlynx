@@ -1,0 +1,18 @@
+id: mobisys-2027
+venue: mobisys
+year: 2027
+location: { city: Ho Chi Minh City, country: VN, venue: "The Reverie Saigon" }
+event: { start: 2027-06-21, end: 2027-06-25 }
+deadlines:
+  - { kind: abstract,     date: 2026-11-27, time: "23:59", timezone: AoE }
+  - { kind: submission,   date: 2026-12-04, time: "23:59", timezone: AoE }
+  - { kind: other,        label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-01-26, timezone: AoE }
+  - { kind: rebuttal,     label: { en: "Rebuttal period (Feb 8–12)", ja: "反論期間（2/8〜12）" }, date: 2027-02-12, time: "23:59", timezone: AoE }
+  - { kind: notification, date: 2027-03-06, timezone: AoE }
+  - { kind: camera_ready, date: 2027-04-14, timezone: AoE }
+links:
+  website: https://www.sigmobile.org/mobisys/2027/
+sources:
+  - https://www.sigmobile.org/mobisys/2027/
+verified_at: 2026-12-16
+status: confirmed

@@ -1,0 +1,15 @@
+id: srds-2027
+venue: srds
+year: 2027
+location: { city: Neuchâtel, country: CH }
+event: { start: 2027-09-13, end: 2027-09-17 }
+deadlines: []
+links:
+  website: https://srds-conference.org/
+sources:
+  - https://srds-conference.org/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 締切はまだ発表されていません。
+  en: Deadlines are not announced yet.

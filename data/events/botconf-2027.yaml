@@ -1,0 +1,18 @@
+id: botconf-2027
+venue: botconf
+year: 2027
+location: { city: Vannes, country: FR }
+event: { start: 2027-04-27, end: 2027-04-30 }
+deadlines:
+  - { kind: cfp,          date: 2027-01-03, time: "12:00", timezone: Europe/Paris }
+  - { kind: notification, date: 2027-02-02, timezone: Europe/Paris }
+links:
+  website: https://www.botconf.eu/
+  cfp: https://www.botconf.eu/call-for-proposals/
+sources:
+  - https://www.botconf.eu/call-for-proposals/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 4/27 はワークショップ、4/28〜30 が本会議です。採否通知は公式ページ内で 2/2 と 2/3 の 2 つの記載があり、早いほうを表示しています。
+  en: Workshops on Apr 27, conference Apr 28–30. The official page gives both Feb 2 and Feb 3 for notification; the earlier date is shown.

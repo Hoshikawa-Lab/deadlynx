@@ -1,0 +1,18 @@
+id: jsac-2027
+venue: jsac
+year: 2027
+location: { city: Tokyo, country: JP }
+event: { start: 2027-01-19, end: 2027-01-22 }
+deadlines:
+  - { kind: cfp, label: { en: "CFP (second call) closed", ja: "CFP（二次募集）締切" }, date: 2026-11-17, timezone: Asia/Tokyo }
+links:
+  website: https://jsac.jpcert.or.jp/
+  cfp: https://jsac.jpcert.or.jp/cfp.html
+sources:
+  - https://jsac.jpcert.or.jp/
+  - https://jsac.jpcert.or.jp/cfp.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: JPCERT/CC が主催します。CFP は締め切られています。
+  en: Organized by JPCERT/CC. The call for presentations has closed.

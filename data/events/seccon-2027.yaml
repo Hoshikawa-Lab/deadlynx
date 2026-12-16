@@ -1,0 +1,18 @@
+id: seccon-2027
+venue: seccon
+year: 2027
+location: { city: Tokyo, country: JP, venue: "浅草橋ヒューリックホール＆カンファレンス" }
+event: { start: 2027-02-20, end: 2027-02-21 }
+deadlines:
+  - { kind: cfp, cycle: "1st", label: { en: "Open Conference talks", ja: "オープンカンファレンス講演募集" }, date: 2026-10-11, time: "23:59", timezone: Asia/Tokyo }
+  - { kind: cfp, cycle: "2nd", label: { en: "Open Conference talks", ja: "オープンカンファレンス講演募集" }, date: 2026-11-08, time: "23:59", timezone: Asia/Tokyo }
+links:
+  website: https://www.seccon.jp/
+sources:
+  - https://www.seccon.jp/15/ep270220.html
+  - https://www.seccon.jp/15/seccon_conference/open_conference_en.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: SECCON 15 電脳会議です。CTF の決勝（SECCON Tournament）も同じ会場で開かれます。
+  en: SECCON 15 DENNO-KAIGI. The CTF final (SECCON Tournament) is held at the same venue.

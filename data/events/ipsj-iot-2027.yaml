@@ -1,0 +1,18 @@
+id: ipsj-iot-2027
+venue: ipsj-iot
+year: 2027
+location: { country: JP }
+event: { start: 2027-03-01, end: 2027-03-03 }
+deadlines:
+  - { kind: submission, label: { en: "Presentation application", ja: "発表申込" }, date: 2027-01-07, time: "23:59", timezone: Asia/Tokyo }
+links:
+  website: https://www.iot.ipsj.or.jp/
+  cfp: https://www.iot.ipsj.or.jp/meeting/76-cfp
+sources:
+  - https://www.iot.ipsj.or.jp/
+  - https://www.iot.ipsj.or.jp/meeting/76-cfp
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。ここでは発表申込を受け付けている次の回を表示しています（第 76 回研究会。電子情報通信学会 IA・SITE 研究会と連催）。
+  en: This committee meets several times a year. Shown here is the next meeting still accepting presentation applications (76th meeting, held jointly with IEICE IA and SITE).

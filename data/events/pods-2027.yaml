@@ -1,0 +1,23 @@
+id: pods-2027
+venue: pods
+year: 2027
+location: { city: Huntington Beach, country: US }
+event: { start: 2027-06-13, end: 2027-06-18 }
+deadlines:
+  - { kind: abstract,     cycle: "Cycle 2", date: 2026-12-03, time: "23:59", timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 2", date: 2026-12-10, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     cycle: "Cycle 2", label: { en: "Rebuttal (Jan 26–29)", ja: "反論期間（1/26〜29）" }, date: 2027-01-29, time: "23:59", timezone: AoE }
+  - { kind: other,        cycle: "Cycle 2", label: { en: "Initial notification", ja: "一次通知" }, date: 2027-02-08, timezone: AoE }
+  - { kind: other,        cycle: "Cycle 2", label: { en: "Revision due", ja: "改訂版の提出" }, date: 2027-02-22, time: "23:59", timezone: AoE }
+  - { kind: notification, cycle: "Cycle 2", date: 2027-03-01, timezone: AoE }
+links:
+  website: https://2027.sigmod.org/
+  cfp: https://2027.sigmod.org/calls_papers_pods_research.shtml
+sources:
+  - https://2027.sigmod.org/calls_papers_important_dates.shtml
+  - https://2027.sigmod.org/calls_papers_pods_research.shtml
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: SIGMOD 2027 と同時開催です。Cycle 1 の締切（2026 年 5 月）はすべて過ぎているため省いています。
+  en: Held together with SIGMOD 2027. Cycle 1 deadlines (May 2026) have all passed and are omitted.

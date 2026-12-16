@@ -1,0 +1,16 @@
+id: ipsj-dbs-2026
+venue: ipsj-dbs
+year: 2026
+location: { country: JP }
+event: { start: 2026-12-18, end: 2026-12-19 }
+deadlines:
+  - { kind: submission, label: { en: "Presentation application", ja: "発表申込" }, date: 2026-11-02, timezone: Asia/Tokyo }
+links:
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IPSJ-DBS
+sources:
+  - https://ken.ieice.org/ken/program/index.php?tgid=IPSJ-DBS
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。発表申込を受け付けている回がないため、次に開かれる回を表示しています（IFAT 研究会と共催、電子情報通信学会 DE 研究会と連催）。
+  en: This group meets several times a year. No meeting is accepting applications, so the next meeting is shown (with IPSJ IFAT and IEICE DE).

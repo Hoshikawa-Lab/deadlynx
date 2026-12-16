@@ -1,0 +1,17 @@
+id: ecrts-2027
+venue: ecrts
+year: 2027
+location: { city: Prague, country: CZ }
+event: { start: 2027-07-13, end: 2027-07-16 }
+deadlines:
+  - { kind: submission, date: 2027-02-26, timezone: AoE }
+links:
+  website: https://www.ecrts.org/
+  cfp: https://www.ecrts.org/call-for-papers/
+sources:
+  - https://www.ecrts.org/call-for-papers/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 採否通知と最終原稿の締切はまだ発表されていません。
+  en: Notification and camera-ready dates are not announced yet.

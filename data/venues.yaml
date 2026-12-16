@@ -119,6 +119,38 @@
   tags: [security]
   website: https://www.iwsec.org/
 
+- id: raid
+  short: RAID
+  name:
+    en: International Symposium on Research in Attacks, Intrusions and Defenses
+  tier: 2
+  tags: [security]
+  website: https://raid2027.org/
+
+- id: woot
+  short: WOOT
+  name:
+    en: USENIX WOOT Conference on Offensive Technologies
+  tier: 2
+  tags: [security]
+  website: https://www.usenix.org/conference/woot27
+
+- id: codaspy
+  short: ACM CODASPY
+  name:
+    en: ACM Conference on Data and Application Security and Privacy
+  tier: 2
+  tags: [security, privacy]
+  website: https://www.codaspy.org/
+
+- id: satml
+  short: IEEE SaTML
+  name:
+    en: IEEE Conference on Secure and Trustworthy Machine Learning
+  tier: 2
+  tags: [security]
+  website: https://satml.org/
+
 # ---- Tier 3（国内・産業系） ----
 - id: codeblue
   short: CODE BLUE
@@ -153,6 +185,30 @@
   tags: [security, crypto]
   website: https://www.iacr.org/meetings/asiacrypt/
 
+- id: pkc
+  short: PKC
+  name:
+    en: IACR International Conference on Practice and Theory of Public-Key Cryptography
+  tier: 2
+  tags: [security, crypto]
+  website: https://pkc.iacr.org/2027/
+
+- id: ct-rsa
+  short: CT-RSA
+  name:
+    en: Cryptographers' Track at the RSA Conference
+  tier: 2
+  tags: [security, crypto]
+  website: https://www.rsaconference.com/usa/programs/cryptography
+
+- id: rwc
+  short: RWC
+  name:
+    en: Real World Crypto Symposium
+  tier: 2
+  tags: [security, crypto]
+  website: https://rwc.iacr.org/
+
 - id: ches
   short: CHES
   name:
@@ -185,6 +241,54 @@
   tier: 3
   tags: [security, industry]
   website: https://defcon.org/
+
+- id: blackhat-eu
+  short: Black Hat Europe
+  name:
+    en: Black Hat Europe
+  tier: 3
+  tags: [security, industry]
+  website: https://www.blackhat.com/upcoming.html
+
+- id: rsac
+  short: RSAC
+  name:
+    en: RSA Conference
+  tier: 3
+  tags: [security, industry]
+  website: https://www.rsaconference.com/usa
+
+- id: botconf
+  short: Botconf
+  name:
+    en: Botconf
+  tier: 3
+  tags: [security, industry]
+  website: https://www.botconf.eu/
+
+- id: jsac
+  short: JSAC
+  name:
+    en: JSAC (JPCERT/CC Security Analyst Conference)
+  tier: 3
+  tags: [security, industry]
+  website: https://jsac.jpcert.or.jp/
+
+- id: seccon
+  short: SECCON
+  name:
+    en: SECCON
+  tier: 3
+  tags: [security, industry]
+  website: https://www.seccon.jp/
+
+- id: avtokyo
+  short: AVTOKYO
+  name:
+    en: AVTOKYO
+  tier: 3
+  tags: [security, industry]
+  website: https://www.avtokyo.org/
 
 # ---- Tier 3（国内研究会） ----
 - id: icss
@@ -293,6 +397,62 @@
   tags: [network, wireless]
   website: https://www.sigmobile.org/mobicom/
 
+- id: mobisys
+  short: ACM MobiSys
+  name:
+    en: ACM International Conference on Mobile Systems, Applications, and Services
+  tier: 2
+  tags: [network, wireless]
+  website: https://www.sigmobile.org/mobisys/
+
+- id: icnp
+  short: IEEE ICNP
+  name:
+    en: IEEE International Conference on Network Protocols
+  tier: 2
+  tags: [network]
+  website: https://icnp26.cs.ucr.edu/
+
+- id: hotnets
+  short: ACM HotNets
+  name:
+    en: ACM Workshop on Hot Topics in Networks
+  tier: 2
+  tags: [network]
+  website: https://conferences.sigcomm.org/hotnets/
+
+- id: tma
+  short: TMA
+  name:
+    en: Network Traffic Measurement and Analysis Conference
+  tier: 2
+  tags: [network, measurement]
+  website: https://tma.ifip.org/
+
+- id: ifip-networking
+  short: IFIP Networking
+  name:
+    en: IFIP Networking Conference
+  tier: 2
+  tags: [network]
+  website: https://networking.ifip.org/
+
+- id: noms
+  short: IEEE/IFIP NOMS
+  name:
+    en: IEEE/IFIP Network Operations and Management Symposium
+  tier: 2
+  tags: [network, management]
+  website: https://noms2027.ieee-noms.org/
+
+- id: cnsm
+  short: CNSM
+  name:
+    en: International Conference on Network and Service Management
+  tier: 2
+  tags: [network, management]
+  website: https://www.cnsm-conf.org/
+
 # ---- Tier 3（国内研究会） ----
 - id: ieice-in
   short: IN研究会
@@ -320,6 +480,78 @@
   tier: 3
   tags: [network, domestic]
   website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-IA
+
+- id: ieice-nv
+  short: NV研究会
+  name:
+    en: IEICE Technical Committee on Network Virtualization (NV)
+    ja: 電子情報通信学会 ネットワーク仮想化研究会
+  tier: 3
+  tags: [network, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-NV
+
+- id: ieice-icm
+  short: ICM研究会
+  name:
+    en: IEICE Technical Committee on Information and Communication Management (ICM)
+    ja: 電子情報通信学会 情報通信マネジメント研究会
+  tier: 3
+  tags: [network, management, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ICM
+
+- id: ieice-cq
+  short: CQ研究会
+  name:
+    en: IEICE Technical Committee on Communication Quality (CQ)
+    ja: 電子情報通信学会 コミュニケーションクオリティ研究会
+  tier: 3
+  tags: [network, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-CQ
+
+- id: ipsj-iot
+  short: IOT研究会
+  name:
+    en: IPSJ Special Interest Group on Internet and Operation Technology (IOT)
+    ja: 情報処理学会 インターネットと運用技術研究会
+  tier: 3
+  tags: [network, management, domestic]
+  website: https://www.iot.ipsj.or.jp/
+
+# ---- Tier 3（国内シンポジウム） ----
+- id: iots
+  short: IOTS
+  name:
+    en: Internet and Operation Technology Symposium
+    ja: インターネットと運用技術シンポジウム
+  tier: 3
+  tags: [network, management, domestic]
+  website: https://www.iot.ipsj.or.jp/
+
+- id: dicomo
+  short: DICOMO
+  name:
+    en: Multimedia, Distributed, Cooperative, and Mobile Symposium
+    ja: マルチメディア、分散、協調とモバイルシンポジウム
+  tier: 3
+  tags: [network, domestic]
+  website: https://dicomo.org/
+
+# ---- Tier 3（産業系） ----
+- id: janog
+  short: JANOG
+  name:
+    en: JANOG Meeting
+  tier: 3
+  tags: [network, industry]
+  website: https://www.janog.gr.jp/
+
+- id: internet-week
+  short: Internet Week
+  name:
+    en: Internet Week
+  tier: 3
+  tags: [network, industry]
+  website: https://internetweek.jp/
 
 # ======== システム ========
 # ---- Tier 1 ----
@@ -452,6 +684,102 @@
   tags: [systems, embedded]
   website: https://www.rtss.org/
 
+- id: icdcs
+  short: IEEE ICDCS
+  name:
+    en: IEEE International Conference on Distributed Computing Systems
+  tier: 2
+  tags: [systems, os]
+  website: https://icdcs2027.icdcs.org/
+
+- id: socc
+  short: ACM SoCC
+  name:
+    en: ACM Symposium on Cloud Computing
+  tier: 2
+  tags: [systems, os]
+  website: https://acmsocc.org/
+
+- id: hotos
+  short: HotOS
+  name:
+    en: Workshop on Hot Topics in Operating Systems
+  tier: 2
+  tags: [systems, os]
+  website: https://sigops.org/s/conferences/hotos/
+
+- id: apsys
+  short: APSys
+  name:
+    en: ACM SIGOPS Asia-Pacific Workshop on Systems
+  tier: 2
+  tags: [systems, os]
+  website: https://apsys26.github.io/
+
+- id: rtas
+  short: IEEE RTAS
+  name:
+    en: IEEE Real-Time and Embedded Technology and Applications Symposium
+  tier: 2
+  tags: [systems, embedded]
+  website: https://www.rtas.org/
+
+- id: ecrts
+  short: ECRTS
+  name:
+    en: Euromicro Conference on Real-Time Systems
+  tier: 2
+  tags: [systems, embedded]
+  website: https://www.ecrts.org/
+
+- id: emsoft
+  short: EMSOFT
+  name:
+    en: International Conference on Embedded Software
+  tier: 2
+  tags: [systems, embedded]
+  website: https://esweek.org/emsoft/
+
+- id: srds
+  short: IEEE SRDS
+  name:
+    en: IEEE International Symposium on Reliable Distributed Systems
+  tier: 2
+  tags: [systems, dependability]
+  website: https://srds-conference.org/
+
+- id: issre
+  short: IEEE ISSRE
+  name:
+    en: IEEE International Symposium on Software Reliability Engineering
+  tier: 2
+  tags: [systems, dependability]
+  website: https://conf.researchr.org/series/issre
+
+- id: msst
+  short: MSST
+  name:
+    en: International Conference on Massive Storage Systems and Technology
+  tier: 2
+  tags: [systems, storage]
+  website: https://www.msstconference.org/
+
+- id: ics
+  short: ACM ICS
+  name:
+    en: ACM International Conference on Supercomputing
+  tier: 2
+  tags: [systems, hpc]
+  website: https://fcrc.acm.org/
+
+- id: euro-par
+  short: Euro-Par
+  name:
+    en: International European Conference on Parallel and Distributed Computing
+  tier: 2
+  tags: [systems, hpc]
+  website: https://www.euro-par.org/
+
 # ---- Tier 3（国内研究会） ----
 - id: ipsj-os
   short: OS研究会
@@ -498,6 +826,33 @@
   tags: [systems, architecture, domestic]
   website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-CPSY
 
+- id: ieice-dc
+  short: DC研究会
+  name:
+    en: IEICE Technical Committee on Dependable Computing (DC)
+    ja: 電子情報通信学会 ディペンダブルコンピューティング研究会
+  tier: 3
+  tags: [systems, dependability, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC
+
+# ---- Tier 3（国内シンポジウム） ----
+- id: comsys
+  short: ComSys
+  name:
+    en: Computer System Symposium
+    ja: コンピュータシステム・シンポジウム
+  tier: 3
+  tags: [systems, os, domestic]
+  website: https://www.sigos.ipsj.or.jp/
+
+- id: xsig
+  short: xSIG
+  name:
+    en: Cross-disciplinary Workshop on Computing Systems, Infrastructures, and Programming
+  tier: 3
+  tags: [systems, architecture, hpc, domestic]
+  website: https://xsig.ipsj.or.jp/
+
 # ======== システム: データベース ========
 # ---- Tier 1 ----
 - id: sigmod
@@ -523,6 +878,14 @@
   tier: 1
   tags: [systems, database]
   website: https://icde2027.github.io/
+
+- id: pods
+  short: PODS
+  name:
+    en: ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems
+  tier: 2
+  tags: [systems, database]
+  website: https://2027.sigmod.org/
 
 # ---- Tier 2 ----
 - id: edbt
@@ -550,3 +913,12 @@
   tier: 3
   tags: [systems, database, domestic]
   website: https://pub.confit.atlas.jp/ja/event/deim2027
+
+- id: ipsj-dbs
+  short: DBS研究会
+  name:
+    en: IPSJ Special Interest Group on Database Systems (DBS)
+    ja: 情報処理学会 データベースシステム研究会
+  tier: 3
+  tags: [systems, database, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IPSJ-DBS

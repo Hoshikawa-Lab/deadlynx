@@ -1,0 +1,16 @@
+id: iots-2026
+venue: iots
+year: 2026
+location: { city: Matsue, country: JP, venue: "くにびきメッセ" }
+event: { start: 2026-12-17, end: 2026-12-18 }
+deadlines: []
+links:
+  website: https://www.iot.ipsj.or.jp/symposium/iots2026/
+  cfp: https://www.iot.ipsj.or.jp/symposium/iots2026-cfp/
+sources:
+  - https://www.iot.ipsj.or.jp/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 第 19 回です。現地とオンラインのハイブリッド開催です。発表の募集は締め切られています。
+  en: The 19th symposium, held onsite and online. Submissions have closed.
