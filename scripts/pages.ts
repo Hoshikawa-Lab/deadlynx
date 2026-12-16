@@ -15,3 +15,34 @@ export const keyOf = (url: string) => {
 };
 
 export const pagePath = (url: string) => join(PAGES_DIR, `${keyOf(url)}.txt`);
+
+/* ---------------- HTML → テキスト ---------------- */
+const ENTITIES: Record<string, string> = {
+  amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ndash: "–", mdash: "—",
+  hellip: "…", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", middot: "·", copy: "©", reg: "®",
+};
+function decodeEntities(s: string) {
+  return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e: string) => {
+    if (e[0] === "#") {
+      const n = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+      return Number.isFinite(n) && n > 0 && n < 0x110000 ? String.fromCodePoint(n) : m;
+    }
+    return ENTITIES[e.toLowerCase()] ?? m;
+  });
+}
+/** 本文の比較に使うテキスト。見た目に関係しない部分（script, style, 属性など）は捨てる */
+export function htmlToText(html: string) {
+  let s = html
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/<(script|style|noscript|svg|template|head|iframe)\b[\s\S]*?<\/\1\s*>/gi, "")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/?(p|div|section|article|header|footer|main|nav|aside|li|ul|ol|tr|table|thead|tbody|h[1-6]|dt|dd|dl|blockquote|pre|form|fieldset)\b[^>]*>/gi, "\n")
+    .replace(/<\/?(td|th)\b[^>]*>/gi, "\t")
+    .replace(/<[^>]+>/g, "");
+  s = decodeEntities(s);
+  return s
+    .split("\n")
+    .map((line) => line.replace(/[ \t 　]+/g, " ").trim())
+    .filter(Boolean)
+    .join("\n");
+}
