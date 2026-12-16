@@ -6,6 +6,9 @@
 > ⚠️ 掲載情報は必ず各学会の公式サイトで確認してください。誤りを見つけたら [Issue で報告](../../issues/new?template=report-error.yml)してください。
 > *Always confirm dates on the official conference website. Found a mistake? Please open an issue.*
 
+<img width="2549" height="1225" alt="image" src="https://github.com/user-attachments/assets/123a3b20-59ed-40b2-b7e7-8ca79785216e" />
+
+
 ## 収録している分野 / Fields
 
 | 分野 | 下位分野 |
