@@ -10,3 +10,5 @@ dist/
 data/watch/pages/
 # ローカルの開発ツールの設定
 .claude/
+# 手元だけの計画メモ（公開しない）
+PLAN.md
