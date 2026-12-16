@@ -576,12 +576,13 @@
       "ieice-cpsy-2027"
     ],
     "hash": "5fde81fdff660b2ef506cab57f6017539029948bca1d6f70caae3def198b0491",
-    "hv": 3,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 3234,
     "first_seen": "2026-12-16T08:11:13.331Z",
-    "last_changed": "2026-12-16T08:11:13.331Z"
+    "last_changed": "2026-12-16T08:11:13.331Z",
+    "error_since": "2026-12-16T09:43:27.039Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-ICSS-eb5bb536": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ICSS",
@@ -589,12 +590,13 @@
       "icss-2027"
     ],
     "hash": "6d0cff51502b6e4df0f3195a60d17b4c77c717b2a4d0984e184a283885543db2",
-    "hv": 3,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 2775,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-16T07:58:32.136Z",
+    "error_since": "2026-12-16T09:43:27.039Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-IN-d514dfb6": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-IN",
@@ -602,12 +604,13 @@
       "ieice-in-2027"
     ],
     "hash": "ff7e9a20a00eb526f3588c7237c747c1cef7bd24323c157915dbc34d654620a5",
-    "hv": 3,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 3130,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-16T07:58:32.136Z",
+    "error_since": "2026-12-16T09:43:27.039Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-ISEC-b1b6b941": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ISEC",
@@ -615,12 +618,13 @@
       "isec-2027"
     ],
     "hash": "6697d8149060ce7300b237d3a052da5345154148d22092c3ede6bae4c8b4b0d8",
-    "hv": 3,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 2608,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-16T07:58:32.136Z",
+    "error_since": "2026-12-16T09:43:27.039Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-NS-ff867b62": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-NS",
@@ -628,12 +632,13 @@
       "ieice-ns-2027"
     ],
     "hash": "2e94afab9258998a8789026fc5f037b4ed753664c3506439406f7c08db8dc247",
-    "hv": 3,
-    "status": "ok",
-    "http": 200,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
     "chars": 4679,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-16T07:58:32.136Z",
+    "error_since": "2026-12-16T09:43:27.039Z"
   },
   "middleware-conf-github-io-2027-605e71e5": {
     "url": "https://middleware-conf.github.io/2027",
