@@ -21,7 +21,12 @@ const TIMEOUT_MS = 30_000;
 const CONCURRENCY = 4; // 全体の同時取得数（同じホストへは 1 本ずつ）
 const SHORT_TEXT = 400; // これより短い本文は「JavaScript で描画するページかも」として知らせる
 const STALE_DAYS = 30;
-const HASH_VERSION = 2; // verified_at がこれより古いイベントを知らせる
+const HASH_VERSION = 3;
+/** 取得のたびに変わるだけで、日程と関係のない行（比較から外す） */
+const VOLATILE_LINES = [
+  // researchr（conf.researchr.org、*.sigplan.org など）のヘッダーに出る現在時刻。例: "xWed 16 Dec 10:41"
+  /^x?(Mon|Tue|Wed|Thu|Fri|Sat|Sun) \d{1,2} (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{1,2}:\d{2}$/,
+]; // verified_at がこれより古いイベントを知らせる
 
 
 type PageState = {
@@ -148,7 +153,9 @@ await runLimited([...targets.keys()], (u) => new URL(u).hostname, async (url) =>
   const evs = [...targets.get(url)!].sort();
   const prev = state[key];
   try {
-    const { text, http } = await fetchText(url);
+    const fetched = await fetchText(url);
+    const http = fetched.http;
+    const text = fetched.text.split("\n").filter((l) => !VOLATILE_LINES.some((re) => re.test(l))).join("\n");
     // 行の並び順は日程と関係がなく、配信元によって変わることがある（スポンサー一覧など）。
     // そこで、重複を除いて並べ替えた行の集まりでハッシュを取り、並び順だけの違いは変更とみなさない
     const hash = createHash("sha256").update([...new Set(text.split("\n"))].sort().join("\n")).digest("hex");
