@@ -158,7 +158,10 @@ a { color: inherit; }
 .tl-month.current { color: var(--red); font-weight: 700; }
 
 .tl-row { display: flex; border-bottom: 1px solid var(--line); }
-.tl-row:hover .tl-name, .tl-row:hover .tl-track { background-color: var(--hover); }
+.tl-row:hover .tl-track { background-color: var(--hover); }
+/* 学会名の欄は左に固定され、横にスクロールするとタイムラインの上に重なる。
+   半透明の色だけにすると下が透けるので、不透明な背景の上に重ねる */
+.tl-row:hover .tl-name { background: linear-gradient(var(--hover), var(--hover)), var(--bg); }
 .tl-name {
   position: sticky; left: 0; z-index: 3; width: var(--name-w); flex: none; background: var(--bg);
   border-right: 1px solid var(--line); padding: 8px 12px 8px 13px; cursor: pointer; text-align: left; border-top: 0;
