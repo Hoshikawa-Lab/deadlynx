@@ -17,7 +17,6 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
-  actions: write # セキュリティレビューのワークフローを呼ぶため
 
 concurrency:
   group: watch
@@ -27,6 +26,8 @@ jobs:
   watch:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    outputs:
+      pr: ${{ steps.pr.outputs.number }}
     env:
       HAS_CLAUDE_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
     steps:
@@ -73,10 +74,12 @@ jobs:
           cat "$RUNNER_TEMP/extract.md" >> "$RUNNER_TEMP/report.md"
 
       - name: Open or update the pull request
+        id: pr
         if: steps.watch.outputs.changed != '0' || steps.watch.outputs.new != '0'
         env:
           GH_TOKEN: ${{ github.token }}
           BRANCH: watch/pages
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -88,12 +91,10 @@ jobs:
           if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
             gh pr edit "$BRANCH" --title "$title" --body-file "$RUNNER_TEMP/report.md"
           else
-            gh pr create --head "$BRANCH" --base "${{ github.event.repository.default_branch }}" \
+            gh pr create --head "$BRANCH" --base "$DEFAULT_BRANCH" \
               --title "$title" --body-file "$RUNNER_TEMP/report.md"
           fi
-          # このトークンで作った PR では pull_request のワークフローが承認待ちになるので、レビューを直接呼ぶ
-          pr=$(gh pr view "$BRANCH" --json number --jq .number)
-          gh workflow run security-review.yml --ref "${{ github.event.repository.default_branch }}" -f pr="$pr"
+          echo "number=$(gh pr view "$BRANCH" --json number --jq .number)" >> "$GITHUB_OUTPUT"
 
       - name: Report new failures as an issue
         if: steps.watch.outputs.new_errors != '0'
@@ -123,3 +124,20 @@ jobs:
       - name: Summary
         if: always()
         run: cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY" || true
+
+  # このトークンで作った PR では pull_request のワークフローが承認待ちになるので、レビューを直接呼ぶ。
+  # ワークフローを呼ぶ権限（actions: write）は、外部のページを扱う watch ジョブには付けず、このジョブだけに付ける
+  review:
+    needs: watch
+    if: needs.watch.outputs.pr != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          PR: ${{ needs.watch.outputs.pr }}
+        run: gh workflow run security-review.yml --ref "$DEFAULT_BRANCH" -f pr="$PR"
