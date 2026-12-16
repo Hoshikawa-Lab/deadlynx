@@ -17,6 +17,7 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
+  actions: write # セキュリティレビューのワークフローを呼ぶため
 
 concurrency:
   group: watch
@@ -90,6 +91,9 @@ jobs:
             gh pr create --head "$BRANCH" --base "${{ github.event.repository.default_branch }}" \
               --title "$title" --body-file "$RUNNER_TEMP/report.md"
           fi
+          # このトークンで作った PR では pull_request のワークフローが承認待ちになるので、レビューを直接呼ぶ
+          pr=$(gh pr view "$BRANCH" --json number --jq .number)
+          gh workflow run security-review.yml --ref "${{ github.event.repository.default_branch }}" -f pr="$pr"
 
       - name: Report new failures as an issue
         if: steps.watch.outputs.new_errors != '0'
