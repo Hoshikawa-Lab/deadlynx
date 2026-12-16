@@ -1,0 +1,14 @@
+id: blackhat-eu-2027
+venue: blackhat-eu
+year: 2027
+location: { city: London, country: GB, venue: "ExCeL London" }
+deadlines: []
+links:
+  website: https://www.blackhat.com/upcoming.html
+sources:
+  - https://www.blackhat.com/upcoming.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 会場（ロンドン ExCeL）だけが発表されています。日程は「TBA」です。
+  en: Only the venue (ExCeL London) is announced; the dates are "TBA".

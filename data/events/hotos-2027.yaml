@@ -1,0 +1,19 @@
+id: hotos-2027
+venue: hotos
+year: 2027
+location: { city: Burghausen, country: DE }
+event: { start: 2027-05-24, end: 2027-05-26 }
+deadlines:
+  - { kind: submission,   date: 2027-02-01, timezone: AoE }
+  - { kind: notification, date: 2027-04-09, timezone: AoE }
+  - { kind: camera_ready, date: 2027-05-03, timezone: AoE }
+links:
+  website: https://sigops.org/s/conferences/hotos/2027/
+  cfp: https://sigops.org/s/conferences/hotos/2027/cfp.html
+sources:
+  - https://sigops.org/s/conferences/hotos/2027/cfp.html
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: "第 21 回です（隔年開催）。締切の時刻とタイムゾーンは公式に記載がないため、AoE として表示しています。"
+  en: "The 21st workshop (held every two years). No deadline time or time zone is stated; AoE is assumed."

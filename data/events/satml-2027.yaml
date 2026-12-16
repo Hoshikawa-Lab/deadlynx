@@ -1,0 +1,22 @@
+id: satml-2027
+venue: satml
+year: 2027
+location: { city: Reykjavik, country: IS }
+event: { start: 2027-05-03, end: 2027-05-06 }
+deadlines:
+  - { kind: abstract,     date: 2026-09-22, time: "23:59", timezone: AoE }
+  - { kind: submission,   date: 2026-09-29, time: "23:59", timezone: AoE }
+  - { kind: other,        label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2026-11-04, timezone: AoE }
+  - { kind: rebuttal,     label: { en: "Discussion and revision phase ends", ja: "議論・改訂期間の終了" }, date: 2026-12-09, time: "23:59", timezone: AoE }
+  - { kind: notification, date: 2026-12-16, timezone: AoE }
+  - { kind: other,        label: { en: "Revisions due", ja: "改訂版の提出" }, date: 2027-01-21, time: "23:59", timezone: AoE }
+  - { kind: notification, label: { en: "Revision notification", ja: "改訂版の採否通知" }, date: 2027-02-01, timezone: AoE }
+links:
+  website: https://satml.org/
+sources:
+  - https://satml.org/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 最終原稿の締切は「2027 年 2 月中旬（未確定）」とされています。
+  en: The camera-ready deadline is "mid-Feb 2027 (exact date TBC)".

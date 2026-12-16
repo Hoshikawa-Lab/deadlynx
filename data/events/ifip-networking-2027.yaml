@@ -1,0 +1,19 @@
+id: ifip-networking-2027
+venue: ifip-networking
+year: 2027
+location: { city: Dublin, country: IE, venue: "University College Dublin" }
+event: { start: 2027-06-13, end: 2027-06-16 }
+deadlines:
+  - { kind: abstract,     date: 2027-01-15, timezone: AoE }
+  - { kind: submission,   date: 2027-01-22, timezone: AoE }
+  - { kind: notification, date: 2027-04-09, timezone: AoE }
+  - { kind: camera_ready, date: 2027-05-07, timezone: AoE }
+links:
+  website: https://networking.ifip.org/2027/
+sources:
+  - https://networking.ifip.org/2027/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: "締切の時刻とタイムゾーンは公式に記載がないため、AoE として表示しています。"
+  en: "No deadline time or time zone is stated; AoE is assumed."

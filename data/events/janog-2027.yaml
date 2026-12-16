@@ -1,0 +1,18 @@
+id: janog-2027
+venue: janog
+year: 2027
+location: { city: Fukui, country: JP, venue: "福井市体育館・フェニックス・プラザ" }
+event: { start: 2027-01-20, end: 2027-01-22 }
+deadlines:
+  - { kind: cfp, label: { en: "Lightning talks", ja: "ライトニングトーク募集" }, date: 2026-12-22, timezone: Asia/Tokyo }
+  - { kind: cfp, label: { en: "Late-slot program", ja: "駆け込みプログラム募集" }, date: 2027-01-05, timezone: Asia/Tokyo }
+links:
+  website: https://www.janog.gr.jp/meeting/janog59/
+sources:
+  - https://www.janog.gr.jp/
+  - https://www.janog.gr.jp/meeting/janog59/program-lastslot/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: JANOG59 Meeting in Fukui です。駆け込みプログラムは 1 枠だけで、採択が決まると締切前でも募集を終えます。
+  en: JANOG59 Meeting in Fukui. The late-slot program has a single slot and may close early once filled.

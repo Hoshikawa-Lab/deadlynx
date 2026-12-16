@@ -1,0 +1,17 @@
+id: rwc-2027
+venue: rwc
+year: 2027
+location: { city: Seattle, country: US }
+event: { start: 2027-04-05, end: 2027-04-07 }
+deadlines:
+  - { kind: submission,   label: { en: "Contributed talk submission", ja: "一般講演の応募" }, date: 2026-10-15, timezone: AoE }
+  - { kind: notification, date: 2026-12-10, timezone: AoE }
+links:
+  website: https://rwc.iacr.org/2027/
+sources:
+  - https://rwc.iacr.org/2027/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 論文集はなく、講演を募集するシンポジウムです。締切の時刻とタイムゾーンは公式に記載がないため、AoE として表示しています。
+  en: A talk-based symposium with no proceedings. No deadline time or time zone is stated; AoE is assumed.

@@ -1,0 +1,14 @@
+id: ics-2027
+venue: ics
+year: 2027
+location: { city: Atlanta, country: US, venue: "Atlanta Hyatt Regency" }
+deadlines: []
+links:
+  website: https://fcrc.acm.org/
+sources:
+  - https://fcrc.acm.org/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: FCRC 2027（2027/6/5〜11、アトランタ）の一部として開かれます。ICS 自体の開催日と締切は、公式ページでは確認できていません。
+  en: Part of FCRC 2027 (Jun 5–11, 2027, Atlanta). ICS's own dates and deadlines could not be confirmed on an official page.

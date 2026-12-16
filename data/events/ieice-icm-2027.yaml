@@ -1,0 +1,16 @@
+id: ieice-icm-2027
+venue: ieice-icm
+year: 2027
+location: { country: JP }
+event: { start: 2027-03-18, end: 2027-03-19 }
+deadlines:
+  - { kind: submission, label: { en: "Presentation application", ja: "発表申込" }, date: 2027-01-08, timezone: Asia/Tokyo }
+links:
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ICM
+sources:
+  - https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ICM
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。ここでは発表申込を受け付けている次の回を表示しています（テーマは「エレメント管理，管理機能，理論・運用方法論，一般」）。開催日は「予定」とされています。
+  en: This committee meets several times a year. Shown here is the next meeting still accepting presentation applications (topics are element management, management functions, theory and operations methodology, and general). The dates are marked tentative.

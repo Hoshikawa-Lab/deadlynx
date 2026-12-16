@@ -1,0 +1,18 @@
+id: noms-2027
+venue: noms
+year: 2027
+location: { city: Montréal, country: CA }
+event: { start: 2027-05-10, end: 2027-05-14 }
+deadlines:
+  - { kind: submission,   date: 2026-11-30, timezone: AoE }
+  - { kind: notification, date: 2027-02-15, timezone: AoE }
+  - { kind: camera_ready, date: 2027-02-28, timezone: AoE }
+links:
+  website: https://noms2027.ieee-noms.org/
+sources:
+  - https://noms2027.ieee-noms.org/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: "姉妹会議の IM と統合されています。締切の時刻とタイムゾーンは公式に記載がないため、AoE として表示しています。"
+  en: "Merged with its sister conference IM. No deadline time or time zone is stated; AoE is assumed."

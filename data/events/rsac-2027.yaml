@@ -1,0 +1,12 @@
+id: rsac-2027
+venue: rsac
+year: 2027
+location: { city: San Francisco, country: US }
+event: { start: 2027-04-05, end: 2027-04-08 }
+deadlines: []
+links:
+  website: https://www.rsaconference.com/usa
+sources:
+  - https://www.rsaconference.com/usa
+verified_at: 2026-12-16
+status: confirmed

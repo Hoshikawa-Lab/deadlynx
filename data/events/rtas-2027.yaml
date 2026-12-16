@@ -1,0 +1,21 @@
+id: rtas-2027
+venue: rtas
+year: 2027
+location: { city: Boulder, country: US, venue: "Limelight Boulder" }
+event: { start: 2027-05-17, end: 2027-05-20 }
+deadlines:
+  - { kind: submission,   date: 2026-11-05, time: "23:59", timezone: AoE }
+  - { kind: rebuttal,     label: { en: "Author response (Jan 11–15)", ja: "著者回答期間（1/11〜15）" }, date: 2027-01-15, timezone: AoE }
+  - { kind: notification, date: 2027-01-28, timezone: AoE }
+  - { kind: camera_ready, date: 2027-03-30, timezone: AoE }
+links:
+  website: https://2027.rtas.org/
+  cfp: https://2027.rtas.org/cfp/
+sources:
+  - https://2027.rtas.org/cfp/
+  - https://cps-iot-week-2027.sigbed.org/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: CPS-IoT Week 2027 の一部として開かれます。採否通知の日付は「予定」とされています。
+  en: Part of CPS-IoT Week 2027. The notification date is marked tentative.

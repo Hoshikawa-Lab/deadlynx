@@ -1,0 +1,14 @@
+id: raid-2027
+venue: raid
+year: 2027
+location: { city: Chicago, country: US }
+deadlines: []
+links:
+  website: https://raid2027.org/
+sources:
+  - https://raid2027.org/
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 開催地（シカゴ）だけが発表されています。日程と論文募集はまだ発表されていません。
+  en: Only the location (Chicago) is announced. Dates and the call for papers are not announced yet.

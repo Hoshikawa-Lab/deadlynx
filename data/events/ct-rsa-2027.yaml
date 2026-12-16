@@ -1,0 +1,16 @@
+id: ct-rsa-2027
+venue: ct-rsa
+year: 2027
+location: { city: San Francisco, country: US }
+event: { start: 2027-04-05, end: 2027-04-08 }
+deadlines: []
+links:
+  website: https://www.rsaconference.com/usa/programs/cryptography
+sources:
+  - https://www.rsaconference.com/usa
+  - https://www.rsaconference.com/usa/programs/cryptography
+verified_at: 2026-12-16
+status: estimated
+note:
+  ja: RSA Conference 2027（4/5〜8、サンフランシスコ）の中で開かれます。日程は RSA Conference 全体のものです。CT-RSA 2027 の論文募集の公式ページは見つかっていません。
+  en: Held inside RSA Conference 2027 (Apr 5–8, San Francisco); the dates are those of the whole conference. No official CT-RSA 2027 call for papers was found.

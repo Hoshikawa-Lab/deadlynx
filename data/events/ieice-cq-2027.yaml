@@ -1,0 +1,16 @@
+id: ieice-cq-2027
+venue: ieice-cq
+year: 2027
+location: { country: JP }
+event: { start: 2027-03-15, end: 2027-03-17 }
+deadlines:
+  - { kind: submission, label: { en: "Presentation application", ja: "発表申込" }, date: 2027-01-15, timezone: Asia/Tokyo }
+links:
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-CQ
+sources:
+  - https://ken.ieice.org/ken/program/index.php?tgid=IEICE-CQ
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。ここでは発表申込を受け付けている次の回を表示しています（IMQ・IE・MVE 研究会と併催。テーマは「五感に訴えるオンラインメディアとその評価，および一般」）。
+  en: This committee meets several times a year. Shown here is the next meeting still accepting presentation applications (held jointly with IMQ, IE and MVE; topics are online media for the five senses and its evaluation, and general).

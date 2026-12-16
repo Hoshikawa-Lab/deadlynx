@@ -1,0 +1,20 @@
+id: issre-2027
+venue: issre
+year: 2027
+location: { city: Macau, country: MO, venue: "Galaxy Macau" }
+event: { start: 2027-10-19, end: 2027-10-22 }
+deadlines:
+  - { kind: abstract,     date: 2027-04-09, timezone: AoE }
+  - { kind: submission,   date: 2027-04-16, timezone: AoE }
+  - { kind: rebuttal,     label: { en: "Author rebuttal (Jun 7–11)", ja: "反論期間（6/7〜11）" }, date: 2027-06-11, timezone: AoE }
+  - { kind: notification, date: 2027-07-09, timezone: AoE }
+  - { kind: camera_ready, date: 2027-08-20, timezone: AoE }
+links:
+  website: https://conf.researchr.org/home/issre-2027
+sources:
+  - https://conf.researchr.org/dates/issre-2027
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: "Research Track の日程です。締切の時刻とタイムゾーンは公式に記載がないため、AoE として表示しています。"
+  en: "Research Track dates. No deadline time or time zone is stated; AoE is assumed."

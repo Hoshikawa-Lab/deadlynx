@@ -1,0 +1,16 @@
+id: ieice-dc-2027
+venue: ieice-dc
+year: 2027
+location: { country: JP }
+event: { start: 2027-02-22, end: 2027-02-22 }
+deadlines:
+  - { kind: submission, label: { en: "Presentation application", ja: "発表申込" }, date: 2026-12-17, timezone: Asia/Tokyo }
+links:
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC
+sources:
+  - https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC
+verified_at: 2026-12-16
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。ここでは発表申込を受け付けている次の回を表示しています（テーマは「VLSI 設計とテストおよび一般」）。その次の回は ETNET2027（2027/3/28〜30、発表申込 1/19）です。
+  en: This committee meets several times a year. Shown here is the next meeting still accepting presentation applications (topics are VLSI design and test, and general). The meeting after that is ETNET2027 (Mar 28–30, 2027; applications due Jan 19).
