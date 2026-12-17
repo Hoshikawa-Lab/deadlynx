@@ -517,6 +517,33 @@
   tags: [network, management, domestic]
   website: https://www.iot.ipsj.or.jp/
 
+- id: ipsj-dps
+  short: DPS研究会
+  name:
+    en: IPSJ Special Interest Group on Multimedia Communication and Distributed Processing (DPS)
+    ja: 情報処理学会 マルチメディア通信と分散処理研究会
+  tier: 3
+  tags: [network, systems, os, domestic]
+  website: https://www.ipsjdps.org/
+
+- id: ipsj-mbl
+  short: MBL研究会
+  name:
+    en: IPSJ Special Interest Group on Mobile Computing and Smart Society Systems (MBL)
+    ja: 情報処理学会 モバイルコンピューティングと新社会システム研究会
+  tier: 3
+  tags: [network, wireless, domestic]
+  website: https://mbl.ipsj.or.jp/
+
+- id: ipsj-ubi
+  short: UBI研究会
+  name:
+    en: IPSJ Special Interest Group on Ubiquitous Computing Systems (UBI)
+    ja: 情報処理学会 ユビキタスコンピューティングシステム研究会
+  tier: 3
+  tags: [network, wireless, domestic]
+  website: https://sigubi.ipsj.or.jp/
+
 # ---- Tier 3（国内シンポジウム） ----
 - id: iots
   short: IOTS
@@ -808,6 +835,15 @@
   tags: [systems, hpc, domestic]
   website: https://sighpc.ipsj.or.jp/
 
+- id: ipsj-qs
+  short: QS研究会
+  name:
+    en: IPSJ Special Interest Group on Quantum Software (QS)
+    ja: 情報処理学会 量子ソフトウェア研究会
+  tier: 3
+  tags: [systems, hpc, domestic]
+  website: https://sigqs.ipsj.or.jp/
+
 - id: ipsj-emb
   short: EMB研究会
   name:
@@ -816,6 +852,15 @@
   tier: 3
   tags: [systems, embedded, domestic]
   website: https://www.sigemb.jp/
+
+- id: ipsj-sldm
+  short: SLDM研究会
+  name:
+    en: IPSJ Special Interest Group on System and LSI Design Methodology (SLDM)
+    ja: 情報処理学会 システムとLSIの設計技術研究会
+  tier: 3
+  tags: [systems, architecture, domestic]
+  website: https://www.sig-sldm.org/
 
 - id: ieice-cpsy
   short: CPSY研究会
@@ -834,6 +879,24 @@
   tier: 3
   tags: [systems, dependability, domestic]
   website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC
+
+- id: ieice-reconf
+  short: RECONF研究会
+  name:
+    en: IEICE Technical Committee on Reconfigurable Systems (RECONF)
+    ja: 電子情報通信学会 リコンフィギャラブルシステム研究会
+  tier: 3
+  tags: [systems, architecture, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-RECONF
+
+- id: ieice-sc
+  short: SC研究会
+  name:
+    en: IEICE Technical Committee on Services Computing (SC)
+    ja: 電子情報通信学会 サービスコンピューティング研究会
+  tier: 3
+  tags: [systems, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SC
 
 # ---- Tier 3（国内シンポジウム） ----
 - id: comsys
@@ -922,3 +985,12 @@
   tier: 3
   tags: [systems, database, domestic]
   website: https://ken.ieice.org/ken/program/index.php?tgid=IPSJ-DBS
+
+- id: ieice-de
+  short: DE研究会
+  name:
+    en: IEICE Technical Committee on Data Engineering (DE)
+    ja: 電子情報通信学会 データ工学研究会
+  tier: 3
+  tags: [systems, database, domestic]
+  website: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DE

@@ -1,0 +1,17 @@
+id: ipsj-mbl-2027
+venue: ipsj-mbl
+year: 2027
+location: { country: JP }
+event: { start: 2027-02-08, end: 2027-02-09 }
+deadlines:
+  - { kind: submission,   label: { en: "Presentation application", ja: "発表申込" }, date: 2026-12-11, time: "23:59", timezone: Asia/Tokyo }
+  - { kind: camera_ready, label: { en: "Manuscript", ja: "原稿" }, date: 2027-01-05, time: "23:59", timezone: Asia/Tokyo }
+links:
+  website: https://www.ipsj.or.jp/kenkyukai/event/mbl122ubi93.html
+sources:
+  - https://www.ipsj.or.jp/kenkyukai/event/mbl122ubi93.html
+verified_at: 2026-12-17
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。発表申込を受け付けている回がないため、次に開かれる回を表示しています（第 122 回 MBL・第 93 回 UBI 合同研究発表会。発表申込の締切は 12/4 から 12/11 に延長されました。現地開催のみ）。
+  en: This group meets several times a year. No meeting is accepting applications, so the next meeting is shown (122nd MBL / 93rd UBI joint meeting; the application deadline was extended from Dec 4 to Dec 11; in person only).

@@ -1,0 +1,17 @@
+id: ipsj-sldm-2027
+venue: ipsj-sldm
+year: 2027
+location: { country: JP }
+event: { start: 2027-03-28, end: 2027-03-30 }
+deadlines:
+  - { kind: submission,   label: { en: "Presentation application", ja: "発表申込" }, date: 2027-01-19, timezone: Asia/Tokyo }
+  - { kind: camera_ready, label: { en: "Manuscript", ja: "原稿" }, date: 2027-02-17, time: "23:59", timezone: Asia/Tokyo }
+links:
+  website: https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html
+sources:
+  - https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html
+verified_at: 2026-12-17
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。ここでは発表申込を受け付けている次の回を表示しています（ETNET2027。ARC・SLDM・EMB の合同研究発表会で、電子情報通信学会の CPSY・DC 研究会と連催。ハイブリッド開催）。
+  en: This group meets several times a year. Shown here is the next meeting still accepting presentation applications (ETNET2027, a joint ARC/SLDM/EMB meeting held together with IEICE CPSY and DC; hybrid).
