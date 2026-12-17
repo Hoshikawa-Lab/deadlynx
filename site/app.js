@@ -36,6 +36,8 @@ const I18N = {
     weekdays: ["日", "月", "火", "水", "木", "金", "土"],
     disclaimer: "日程は各学会の公式サイトから集めています。投稿前に必ず公式サイトで確認してください。時刻は日本時間です。",
     close: "閉じる", locale: "ja-JP",
+    favOnly: "お気に入りのみ", favAdd: "お気に入りに追加（一覧の上に固定）", favRemove: "お気に入りから外す",
+    favEmpty: "お気に入りはまだありません。会議を選び、詳細パネルの ☆ を押すと登録できます。",
   },
   en: {
     today: "Today",
@@ -51,6 +53,8 @@ const I18N = {
     weekdays: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
     disclaimer: "Dates are collected from official conference websites. Always confirm on the official site before submitting. Times are shown in JST.",
     close: "Close", locale: "en-US",
+    favOnly: "Favorites", favAdd: "Add to favorites (pinned to the top)", favRemove: "Remove from favorites",
+    favEmpty: "No favorites yet. Select a conference and press ☆ in the detail panel to add one.",
   },
 };
 
@@ -61,6 +65,8 @@ const ICONS = {
   ext: '<svg viewBox="0 0 16 16" width="13" height="13"><path d="M9 2.5h4.5V7M13.5 2.5 7.5 8.5M11.5 9.5v3a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   check: '<svg viewBox="0 0 16 16"><path d="M3.5 8.4 6.6 11.3 12.6 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   chev: '<svg viewBox="0 0 16 16"><path d="M4.5 6.2 8 9.7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  star: '<svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 2.6l2.25 4.62 5.06.7-3.68 3.55.9 5.03L10 14.1l-4.53 2.4.9-5.03L2.69 7.92l5.06-.7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>',
+  starOn: '<svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 2.6l2.25 4.62 5.06.7-3.68 3.55.9 5.03L10 14.1l-4.53 2.4.9-5.03L2.69 7.92l5.06-.7Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>',
   x: '<svg viewBox="0 0 20 20" width="18" height="18"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>',
 };
 
@@ -123,6 +129,7 @@ const state = {
   genre: params.get("genre") || "", // "<分野>" か "<分野>/<下位分野>"（例: security/crypto）
   type: params.get("type") || "", // TYPES のどれか
   q: (params.get("q") || "").slice(0, 60),
+  favOnly: params.get("fav") === "1",
   sel: null, // { id, idx } idx: 締切の番号 / "event" / null
   tlScroll: null,
 };
@@ -131,6 +138,19 @@ const now = new Date();
 const todayN = dayNum(now);
 const t = () => I18N[state.lang];
 
+/* お気に入り: 学会（venue）単位でブラウザに保存する。翌年のイベントにもそのまま引き継がれる */
+const FAV_KEY = "deadlynx.favorites";
+const favs = new Set((() => {
+  try { const a = JSON.parse(localStorage.getItem(FAV_KEY) || "[]"); return Array.isArray(a) ? a.filter((x) => typeof x === "string") : []; }
+  catch { return []; }
+})());
+const isFav = (venueId) => favs.has(venueId);
+function toggleFav(venueId) {
+  if (favs.has(venueId)) favs.delete(venueId); else favs.add(venueId);
+  try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch { /* 保存できない環境では、開いている間だけ有効 */ }
+  render();
+}
+
 function syncUrl() {
   const p = new URLSearchParams();
   p.set("lang", state.lang);
@@ -138,6 +158,7 @@ function syncUrl() {
   if (state.genre) p.set("genre", state.genre);
   if (state.type) p.set("type", state.type);
   if (state.q) p.set("q", state.q);
+  if (state.favOnly) p.set("fav", "1");
   if (state.sel) p.set("sel", state.sel.id);
   history.replaceState(null, "", `?${p}`);
 }
@@ -165,6 +186,7 @@ function fieldTree() {
 }
 const regionOf = (cc) => Object.keys(REGION).find((r) => REGION[r].includes(cc)) ?? "other";
 function matchesFilters(ev) {
+  if (state.favOnly && !isFav(ev.venue)) return false;
   const cc = ev.location?.country;
   if (state.place.startsWith("r:") && (!cc || regionOf(cc) !== state.place.slice(2))) return false;
   if (state.place.startsWith("c:") && cc !== state.place.slice(2)) return false;
@@ -184,8 +206,9 @@ function matchesFilters(ev) {
 }
 // 表示順は Tier 順（Tier 自体は画面に出さない）
 function visibleEvents() {
+  // お気に入りは、絞り込みの条件に合うものだけを一覧の上に固定する
   return DATA.events.filter(matchesFilters)
-    .sort((a, b) => (venues[a.venue]?.tier ?? 9) - (venues[b.venue]?.tier ?? 9) || DATA.venues.findIndex((v) => v.id === a.venue) - DATA.venues.findIndex((v) => v.id === b.venue) || a.year - b.year);
+    .sort((a, b) => Number(isFav(b.venue)) - Number(isFav(a.venue)) || (venues[a.venue]?.tier ?? 9) - (venues[b.venue]?.tier ?? 9) || DATA.venues.findIndex((v) => v.id === a.venue) - DATA.venues.findIndex((v) => v.id === b.venue) || a.year - b.year);
 }
 function deadlinesOf(ev) {
   return ev.deadlines.map((d, idx) => ({ ...d, idx, at: toInstant(d) })).sort((a, b) => a.at - b.at);
@@ -259,6 +282,10 @@ function renderFilters() {
     groups: [{ options: [{ value: "", label: t().all }] }, { options: types.map((ty) => ({ value: ty, label: t().types[ty] })) }],
     onChange: (v) => { state.type = v; render(); },
   });
+  const fb = $("favOnly");
+  fb.classList.toggle("on", state.favOnly);
+  fb.setAttribute("aria-pressed", String(state.favOnly));
+  fb.replaceChildren(icon(state.favOnly ? "starOn" : "star"), h("span", null, t().favOnly));
   $("q").placeholder = t().search;
   $("q").closest(".search").classList.toggle("active", !!state.q);
 }
@@ -497,13 +524,13 @@ function renderTimeline() {
       type: "button", class: "tl-name", style: { "--c": col }, onclick: () => select(ev.id, null),
     },
     // 1 行目: 会議名（長ければ省略）。2 行目: 開催地（省略）＋ 右端にラベル。どちらも欄からはみ出さない
-    h("span", { class: "n", title: `${venueName(ev)} ${ev.year}` }, `${venueName(ev)} ${ev.year}`),
+    h("span", { class: "n", title: `${venueName(ev)} ${ev.year}` }, isFav(ev.venue) ? icon("starOn") : null, `${venueName(ev)} ${ev.year}`),
     h("span", { class: "loc" },
       place ? icon("pin") : null,
       h("span", { class: "pl", title: place ?? "" }, place ?? ""),
       ev.status === "estimated" ? h("span", { class: "m" }, t().estimated) : null,
       ev.deadlines.length === 0 ? h("span", { class: "m" }, t().tba) : null));
-    rows.push(h("div", { class: "tl-row", style: { "--c": col, "--on-c": onColors[ev.venue] } }, name, track));
+    rows.push(h("div", { class: `tl-row${isFav(ev.venue) ? " fav" : ""}`, style: { "--c": col, "--on-c": onColors[ev.venue] } }, name, track));
   }
 
   const nowX = nameW + (now.getTime() - fromDayNum(TL.startN).getTime()) / DAY * px;
@@ -516,7 +543,7 @@ function renderTimeline() {
   );
   const scroller = h("div", { class: "tl", onscroll: () => { state.tlScroll = scroller.scrollLeft; } }, canvas);
   $("view").replaceChildren(scroller);
-  if (rows.length === 0) $("view").append(h("div", { class: "empty-view" }, t().noMatch));
+  if (rows.length === 0) $("view").append(h("div", { class: "empty-view" }, state.favOnly && favs.size === 0 ? t().favEmpty : t().noMatch));
   if (state.tlScroll == null) scrollTimelineTo(todayN, false);
   else scroller.scrollLeft = state.tlScroll;
 }
@@ -597,7 +624,13 @@ function renderDetail() {
   if (ev.links?.cfp) links.append(safeLink(ev.links.cfp, t().cfp, icon("ext")));
 
   panel.replaceChildren(
-    h("button", { type: "button", class: "icon-btn d-close", "aria-label": t().close, onclick: closeDetail }, icon("x")),
+    h("div", { class: "d-actions" },
+      h("button", {
+        type: "button", class: `icon-btn d-fav${isFav(ev.venue) ? " on" : ""}`, "aria-pressed": String(isFav(ev.venue)),
+        "aria-label": isFav(ev.venue) ? t().favRemove : t().favAdd, title: isFav(ev.venue) ? t().favRemove : t().favAdd,
+        onclick: () => toggleFav(ev.venue),
+      }, icon(isFav(ev.venue) ? "starOn" : "star")),
+      h("button", { type: "button", class: "icon-btn", "aria-label": t().close, onclick: closeDetail }, icon("x"))),
     h("span", { class: "d-tag" }, h("i"), `${v?.short ?? ev.venue}`, 
       ev.status === "estimated" ? h("span", { class: "d-badge" }, t().estimated) : null),
     h("h2", { class: "d-title" }, `${v?.name?.[state.lang] ?? v?.name?.en ?? ev.venue} ${ev.year}`),
@@ -625,6 +658,7 @@ function goToday() {
 function wire() {
   $("lang").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { state.lang = b.dataset.lang; render(); } });
   $("todayBtn").addEventListener("click", goToday);
+  $("favOnly").addEventListener("click", () => { state.favOnly = !state.favOnly; render(); });
   const q = $("q");
   q.value = state.q;
   q.addEventListener("input", () => { state.q = q.value.slice(0, 60); render(); });
