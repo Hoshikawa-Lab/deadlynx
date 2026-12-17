@@ -5,13 +5,28 @@ location:
   city: Atlanta
   country: US
 event: { start: 2027-10-11, end: 2027-10-15 }
-deadlines: []
+deadlines:
+  - { kind: abstract,     cycle: "Cycle 1", date: 2027-01-11, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 1", date: 2027-01-15, timezone: AoE }
+  - { kind: other,        cycle: "Cycle 1", label: { en: "Online artifact deadline", ja: "アーティファクトの締切" }, date: 2027-01-18, timezone: AoE }
+  - { kind: other,        cycle: "Cycle 1", label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-03-03, timezone: AoE }
+  - { kind: rebuttal,     cycle: "Cycle 1", label: { en: "Rebuttal (Mar 15–22)", ja: "反論期間（3/15〜22）" }, date: 2027-03-22, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 1", date: 2027-04-14, timezone: AoE }
+  - { kind: camera_ready, cycle: "Cycle 1", date: 2027-07-05, timezone: AoE }
+  - { kind: abstract,     cycle: "Cycle 2", date: 2027-04-12, timezone: AoE }
+  - { kind: submission,   cycle: "Cycle 2", date: 2027-04-19, timezone: AoE }
+  - { kind: other,        cycle: "Cycle 2", label: { en: "Online artifact deadline", ja: "アーティファクトの締切" }, date: 2027-04-22, timezone: AoE }
+  - { kind: other,        cycle: "Cycle 2", label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-06-02, timezone: AoE }
+  - { kind: rebuttal,     cycle: "Cycle 2", label: { en: "Rebuttal (Jun 21–28)", ja: "反論期間（6/21〜28）" }, date: 2027-06-28, timezone: AoE }
+  - { kind: notification, cycle: "Cycle 2", date: 2027-07-14, timezone: AoE }
+  - { kind: camera_ready, cycle: "Cycle 2", date: 2027-08-08, timezone: AoE }
 links:
   website: https://sigsac.org/ccs/CCS2027/
 sources:
   - https://sigsac.org/ccs/CCS2027/
-verified_at: 2026-12-15
-status: confirmed
+  - https://github.com/ACM-CCS-2027/CfP/blob/main/CfP.md
+verified_at: 2026-12-17
+status: estimated
 note:
-  en: "Submission deadlines have not been announced yet."
-  ja: "投稿締切はまだ発表されていません。"
+  en: "Deadlines are from the draft Call for Papers released for community feedback (open until Dec 14, 2026); they may change when the CFP is finalized."
+  ja: "締切は、意見募集のために公開された CFP の草案（意見募集は 2026/12/14 まで）によるものです。CFP の確定時に変わる可能性があります。"
