@@ -1,0 +1,12 @@
+id: blackhat-mea-2027
+venue: blackhat-mea
+year: 2027
+location: { city: Riyadh, country: SA, venue: "Riyadh Exhibition & Convention Center, Malham" }
+event: { start: 2027-05-31, end: 2027-06-02 }
+deadlines: []
+links:
+  website: https://www.blackhat.com/upcoming.html
+sources:
+  - https://www.blackhat.com/upcoming.html
+verified_at: 2026-12-17
+status: confirmed

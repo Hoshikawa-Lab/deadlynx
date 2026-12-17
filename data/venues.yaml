@@ -250,6 +250,14 @@
   tags: [security, industry]
   website: https://www.blackhat.com/upcoming.html
 
+- id: blackhat-mea
+  short: Black Hat MEA
+  name:
+    en: Black Hat Middle East & Africa
+  tier: 3
+  tags: [security, industry]
+  website: https://www.blackhat.com/upcoming.html
+
 - id: rsac
   short: RSAC
   name:
