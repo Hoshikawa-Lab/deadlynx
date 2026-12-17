@@ -3,13 +3,19 @@ venue: eurosp
 year: 2027
 location: { city: Madrid, country: ES }
 event: { start: 2027-07-05, end: 2027-07-09 }
-deadlines: []
+deadlines:
+  - { kind: abstract,     date: 2026-11-25, timezone: AoE }
+  - { kind: submission,   date: 2026-12-02, timezone: AoE }
+  - { kind: other,        label: { en: "Early-reject notification", ja: "早期不採録通知" }, date: 2027-01-28, timezone: AoE }
+  - { kind: rebuttal,     label: { en: "Rebuttal (Feb 24–Mar 1)", ja: "反論期間（2/24〜3/1）" }, date: 2027-03-01, timezone: AoE }
+  - { kind: notification, date: 2027-03-18, timezone: AoE }
+  - { kind: camera_ready, date: 2027-04-15, timezone: AoE }
 links:
   website: https://eurosp2027.ieee-security.org/
 sources:
   - https://eurosp2027.ieee-security.org/
-verified_at: 2026-12-15
+verified_at: 2026-12-17
 status: confirmed
 note:
-  en: "Only the dates and city are on the official site so far; deadlines are not posted."
-  ja: "公式サイトには開催日と開催地のみ掲載されています。締切は未掲載です。"
+  en: "The camera-ready deadline is marked tentative."
+  ja: "最終原稿の締切は「暫定」とされています。"
