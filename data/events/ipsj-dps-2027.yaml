@@ -1,0 +1,14 @@
+id: ipsj-dps-2027
+venue: ipsj-dps
+year: 2027
+location: { country: JP }
+deadlines: []
+links:
+  website: https://www.ipsjdps.org/
+sources:
+  - https://www.ipsj.or.jp/kenkyukai/sig-plan2026.html
+verified_at: 2026-12-17
+status: confirmed
+note:
+  ja: 年に数回開催される研究会です。次の回は 2027 年 3 月に CSEC 研究会と合同で開かれる予定ですが、日程と会場はまだ発表されていません。
+  en: This group meets several times a year. The next meeting is planned for March 2027 jointly with CSEC, but its dates and venue are not announced yet.
