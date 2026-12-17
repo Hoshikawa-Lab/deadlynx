@@ -1,4 +1,17 @@
 {
+  "2027-euro-par-org-60ea8c6f": {
+    "url": "https://2027.euro-par.org/",
+    "events": [
+      "euro-par-2027"
+    ],
+    "hash": "140e13a3fa155cdedf0ef02f6030780c8554a72032078003522139b0e25e24b1",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2959,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "2027-eurosys-org-3ff8e38e": {
     "url": "https://2027.eurosys.org/",
     "events": [
@@ -25,6 +38,32 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
   },
+  "2027-rtas-org-c3b71b93": {
+    "url": "https://2027.rtas.org/",
+    "events": [
+      "rtas-2027"
+    ],
+    "hash": "a31e9f7040aa5aff36550bbff0c8796577a9a768c2321146a6caff49017ea6d2",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1909,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "2027-rtas-org-cfp-d651cf1f": {
+    "url": "https://2027.rtas.org/cfp/",
+    "events": [
+      "rtas-2027"
+    ],
+    "hash": "3244ce5d5fc99c2af7273b21bee6ed329fe63024d64966ccfe513f0d35a17238",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 12137,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "2027-rtss-org-3cf6fd8d": {
     "url": "https://2027.rtss.org/",
     "events": [
@@ -41,6 +80,7 @@
   "2027-sigmod-org-6535f50f": {
     "url": "https://2027.sigmod.org/",
     "events": [
+      "pods-2027",
       "sigmod-2027"
     ],
     "hash": "9abb4d99adf3873e9ae58822ec16e0d5abe6e76c2f5ee1f29d1a5ca9b197b18b",
@@ -54,6 +94,7 @@
   "2027-sigmod-org-calls-papers-important-dates-shtml-54a0198b": {
     "url": "https://2027.sigmod.org/calls_papers_important_dates.shtml",
     "events": [
+      "pods-2027",
       "sigmod-2027"
     ],
     "hash": "16861517062add0e0b59a3c6582612847128d430d5128dee68a9e86970a35b49",
@@ -63,6 +104,19 @@
     "chars": 3421,
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
+  },
+  "2027-sigmod-org-calls-papers-pods-research-shtml-dc2aeb23": {
+    "url": "https://2027.sigmod.org/calls_papers_pods_research.shtml",
+    "events": [
+      "pods-2027"
+    ],
+    "hash": "209ae91c3fdc234335542a0c40febff017df6c113eafcc5ae2441db368a98207",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 6591,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "2027-sigmod-org-calls-papers-sigmod-research-shtml-4d9d310c": {
     "url": "https://2027.sigmod.org/calls_papers_sigmod_research.shtml",
@@ -76,6 +130,19 @@
     "chars": 42149,
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
+  },
+  "acmsocc-org-6c63e677": {
+    "url": "https://acmsocc.org/",
+    "events": [
+      "socc-2027"
+    ],
+    "hash": "57e2cbabcd86bf1da0fc6fab93ab3a5ebebb8d515beda73e0494db23c66b426b",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 860,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "acns2027-isg-rhul-ac-uk-5b7284f1": {
     "url": "https://acns2027.isg.rhul.ac.uk/",
@@ -102,6 +169,19 @@
     "chars": 14762,
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
+  },
+  "apsys26-github-io-0c6c05af": {
+    "url": "https://apsys26.github.io/",
+    "events": [
+      "apsys-2027"
+    ],
+    "hash": "e8a84141f6660b28fb9c323e4e550c157f5eea53f7ffa7f815687693d84e41ac",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2460,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "asiaccs2027-cityu-edu-mo-call-for-papers-f0b8e734": {
     "url": "https://asiaccs2027.cityu.edu.mo/call-for-papers/",
@@ -233,6 +313,19 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
   },
+  "conf-researchr-org-dates-issre-2027-e0eb6122": {
+    "url": "https://conf.researchr.org/dates/issre-2027",
+    "events": [
+      "issre-2027"
+    ],
+    "hash": "0bb3705df17315709abb17afc662d970a60ef19a09bfe5b2f943f9128d8f7d5d",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1183,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "conf-researchr-org-home-hpca-2027-a98bfc08": {
     "url": "https://conf.researchr.org/home/hpca-2027",
     "events": [
@@ -245,6 +338,19 @@
     "chars": 2765,
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T09:20:04.004Z"
+  },
+  "conf-researchr-org-home-issre-2027-032daceb": {
+    "url": "https://conf.researchr.org/home/issre-2027",
+    "events": [
+      "issre-2027"
+    ],
+    "hash": "af4f9325fe39ea91c3a20acfefc8320ac423b2afb71ba23395a8d4ca75a160e6",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 3513,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "conf-researchr-org-track-hpca-2027-hpca-2027-main-conference-dfbb1908": {
     "url": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference",
@@ -271,6 +377,32 @@
     "chars": 0,
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
+  },
+  "conferences-sigcomm-org-hotnets-2026-40ce7eb7": {
+    "url": "https://conferences.sigcomm.org/hotnets/2026/",
+    "events": [
+      "hotnets-2027"
+    ],
+    "hash": "fca0de9d39a4a1a431b36a0aba765299aae2a075aee3320746da18f0906ca2a7",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1553,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "conferences-sigcomm-org-hotnets-2027-0972f06f": {
+    "url": "https://conferences.sigcomm.org/hotnets/2027/",
+    "events": [
+      "hotnets-2027"
+    ],
+    "hash": "e816e0bc308154312ba20c3c21c69554717430ff2e6e9876d753699c7a10d80a",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 139,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "conferences-sigcomm-org-imc-2027-5bea200c": {
     "url": "https://conferences.sigcomm.org/imc/2027/",
@@ -337,6 +469,19 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
   },
+  "cps-iot-week-2027-sigbed-org-e4131c3d": {
+    "url": "https://cps-iot-week-2027.sigbed.org/",
+    "events": [
+      "rtas-2027"
+    ],
+    "hash": "ccef0b194307a1c5d403ec5c87bf0104fa20cb76ab478d418b061cc17ed6da58",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1514,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "crypto-iacr-org-2027-af7dd206": {
     "url": "https://crypto.iacr.org/2027/",
     "events": [
@@ -361,6 +506,19 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": null,
     "error_since": "2026-12-16T07:59:53.365Z"
+  },
+  "dicomo-org-256dd4a7": {
+    "url": "https://dicomo.org/",
+    "events": [
+      "dicomo-2027"
+    ],
+    "hash": "51d74eb92b311735be5c20d9ec40ed36129ef96221cf0923726d7fb5a34bc88e",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2009,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "dsn2027-berlin-github-io-a0f109fa": {
     "url": "https://dsn2027-berlin.github.io/",
@@ -440,6 +598,19 @@
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
   },
+  "esweek-org-emsoft-f69f2d77": {
+    "url": "https://esweek.org/emsoft/",
+    "events": [
+      "emsoft-2027"
+    ],
+    "hash": "48e0c7d15c5416086febba92a253ad1ba27154df869c36b147ced3222e65bc08",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 3816,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "eurocrypt-iacr-org-2027-a3702339": {
     "url": "https://eurocrypt.iacr.org/2027/",
     "events": [
@@ -492,6 +663,19 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
   },
+  "fcrc-acm-org-7de0259f": {
+    "url": "https://fcrc.acm.org/",
+    "events": [
+      "ics-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
   "hpdc-sci-utah-edu-2027-66ec8c41": {
     "url": "https://hpdc.sci.utah.edu/2027/",
     "events": [
@@ -517,6 +701,32 @@
     "chars": 19116,
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
+  },
+  "icdcs2027-icdcs-org-59289e88": {
+    "url": "https://icdcs2027.icdcs.org/",
+    "events": [
+      "icdcs-2027"
+    ],
+    "hash": "a96d6d42ba5ea6b4dfe523b2a06185d7d7304747ee160e193c5d0b2fc325f96a",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1858,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "icdcs2027-icdcs-org-calls-call-for-research-papers-ef97f599": {
+    "url": "https://icdcs2027.icdcs.org/calls/call-for-research-papers/",
+    "events": [
+      "icdcs-2027"
+    ],
+    "hash": "357339bd957989f7d83005cdf9170dae09998549f969d71573a2c6def7d86d1f",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 11305,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "icde2027-github-io-595d8a0e": {
     "url": "https://icde2027.github.io/",
@@ -544,31 +754,96 @@
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
   },
+  "icnp26-cs-ucr-edu-338e1575": {
+    "url": "https://icnp26.cs.ucr.edu/",
+    "events": [
+      "icnp-2027"
+    ],
+    "hash": "6540b591fa20842b5452dde0c7f0c8e56f679c08d5af5e0cd0c22cabf428d44b",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2017,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "info-spt-ipsj-or-jp-f6ce21f4": {
+    "url": "https://info.spt.ipsj.or.jp/",
+    "events": [
+      "ipsj-spt-2027"
+    ],
+    "hash": "48c60ed00ebc88ab4f0cd6df6b3db272e3f54b0a97f5d4e958dd5b302cd1ee09",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 3770,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "infocom2027-ieee-infocom-org-78c0bd93": {
     "url": "https://infocom2027.ieee-infocom.org/",
     "events": [
       "infocom-2027"
     ],
-    "hash": "1f12859437801ceb7c1daae245de07c3e51d277a1181ea0b8facbfb49db3488e",
+    "hash": "200c9d742661a522688136a90b16be3f2b51e06f8e1ee6e3854371dd27fc795f",
     "hv": 3,
     "status": "ok",
     "http": 200,
-    "chars": 2167,
+    "chars": 2161,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "infocom2027-ieee-infocom-org-call-papers-4b9ed6da": {
     "url": "https://infocom2027.ieee-infocom.org/call-papers",
     "events": [
       "infocom-2027"
     ],
-    "hash": "bdc547ef9623e0efe0321d7521e5962e2305697ab68c39639bd6449138ee9b85",
+    "hash": "5438ce65a8f83708d0748104c1e325a912ad8d0ace2e2c8569714e377922a774",
     "hv": 3,
     "status": "ok",
     "http": 200,
-    "chars": 4738,
+    "chars": 4732,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "internetweek-jp-5874b171": {
+    "url": "https://internetweek.jp/",
+    "events": [
+      "internet-week-2027"
+    ],
+    "hash": "ed842b1366e61382abc454c9730d0f4bed0f315f8b9e59daca2d416333166685",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 6698,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "jsac-jpcert-or-jp-51f52f84": {
+    "url": "https://jsac.jpcert.or.jp/",
+    "events": [
+      "jsac-2027"
+    ],
+    "hash": "d5c19c4490374318640c34f5870537ae03c88e6dbe6d87604b842568017d7e61",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 393,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "jsac-jpcert-or-jp-cfp-html-455a6bc0": {
+    "url": "https://jsac.jpcert.or.jp/cfp.html",
+    "events": [
+      "jsac-2027"
+    ],
+    "hash": "34fce50bc9f120fdfbbd0e5ed363814668f341d11d62459129bb7fba2aa96293",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 3835,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-CPSY-9584ce11": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-CPSY",
@@ -583,6 +858,58 @@
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z",
     "error_since": "2026-12-16T09:43:27.039Z"
+  },
+  "ken-ieice-org-ken-program-index-php-tgid-IEICE-CQ-016f5f5d": {
+    "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-CQ",
+    "events": [
+      "ieice-cq-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
+  "ken-ieice-org-ken-program-index-php-tgid-IEICE-DC-75d922be": {
+    "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC",
+    "events": [
+      "ieice-dc-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
+  "ken-ieice-org-ken-program-index-php-tgid-IEICE-IA-5b4761cb": {
+    "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-IA",
+    "events": [
+      "ieice-ia-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
+  "ken-ieice-org-ken-program-index-php-tgid-IEICE-ICM-e43dbc21": {
+    "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ICM",
+    "events": [
+      "ieice-icm-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
   },
   "ken-ieice-org-ken-program-index-php-tgid-IEICE-ICSS-eb5bb536": {
     "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-ICSS",
@@ -640,6 +967,71 @@
     "last_changed": "2026-12-16T07:58:32.136Z",
     "error_since": "2026-12-16T09:43:27.039Z"
   },
+  "ken-ieice-org-ken-program-index-php-tgid-IEICE-NV-0ecefb28": {
+    "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-NV",
+    "events": [
+      "ieice-nv-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
+  "ken-ieice-org-ken-program-index-php-tgid-IPSJ-CSEC-fff07aa9": {
+    "url": "https://ken.ieice.org/ken/program/index.php?tgid=IPSJ-CSEC",
+    "events": [
+      "ipsj-csec-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
+  "ken-ieice-org-ken-program-index-php-tgid-IPSJ-DBS-4f0ac4ca": {
+    "url": "https://ken.ieice.org/ken/program/index.php?tgid=IPSJ-DBS",
+    "events": [
+      "ipsj-dbs-2026"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
+  "ken-ieice-org-ken-program-index-php-tgid-IPSJ-SPT-b9178411": {
+    "url": "https://ken.ieice.org/ken/program/index.php?tgid=IPSJ-SPT",
+    "events": [
+      "ipsj-spt-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
+  "microarch-org-3ddbffb7": {
+    "url": "https://microarch.org/",
+    "events": [
+      "micro-2027"
+    ],
+    "hash": "ddcdc24c3e34552c22d4ad79cb3143ff4cbccbc52e4cb6aa17a43e1d82b3d77f",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2479,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "middleware-conf-github-io-2027-605e71e5": {
     "url": "https://middleware-conf.github.io/2027",
     "events": [
@@ -665,6 +1057,32 @@
     "chars": 18295,
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
+  },
+  "networking-ifip-org-2027-1676d992": {
+    "url": "https://networking.ifip.org/2027/",
+    "events": [
+      "ifip-networking-2027"
+    ],
+    "hash": "3dd9385c6106be6fbb553143dfa775984a30d68c82b71c0fcfa15b8630189877",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2064,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "noms2027-ieee-noms-org-132824f4": {
+    "url": "https://noms2027.ieee-noms.org/",
+    "events": [
+      "noms-2027"
+    ],
+    "hash": "73eef2c50fd660f74813de7bbbcfd706c109118ea3ba7b57501bcfb1d9c77b90",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2410,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "ntu-dtc-github-io-wisec2027-call-for-papers-06d03447": {
     "url": "https://ntu-dtc.github.io/wisec2027/call-for-papers/",
@@ -704,6 +1122,19 @@
     "chars": 3338,
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
+  },
+  "pkc-iacr-org-2027-af1cd490": {
+    "url": "https://pkc.iacr.org/2027/",
+    "events": [
+      "pkc-2027"
+    ],
+    "hash": "fa360da5346fc31cc4a7f60251e3d0d1b2d826339bd205c269cfeea4cf93b162",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1469,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "ppopp27-sigplan-org-ff7f98bc": {
     "url": "https://ppopp27.sigplan.org/",
@@ -757,18 +1188,57 @@
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
   },
+  "raid2027-org-a9e8deb9": {
+    "url": "https://raid2027.org/",
+    "events": [
+      "raid-2027"
+    ],
+    "hash": "e2c11502f1c51fe8c201015d9e35ffa1e091e3bcb3efacf3bfcf0bfbad880920",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1550,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "rwc-iacr-org-2027-5e803d7c": {
+    "url": "https://rwc.iacr.org/2027/",
+    "events": [
+      "rwc-2027"
+    ],
+    "hash": "377ff230033a3eca870b10655112aafcdcf2f74d900d2b42a2debbea092a9244",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1110,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "satml-org-9a08e294": {
+    "url": "https://satml.org/",
+    "events": [
+      "satml-2027"
+    ],
+    "hash": "a36760d9c4ee04fc6d8c49a9961e696d5a9dff8f0ed8a4e70d8c5707d53eb7c8",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 4329,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "sc27-supercomputing-org-7a180728": {
     "url": "https://sc27.supercomputing.org/",
     "events": [
       "sc-2027"
     ],
-    "hash": "838d1634dc247ff508fded9e648c0df25c05b0e8a7ea4e14900d277d07703e58",
+    "hash": "5b46549eb4a5c016155b38b2bdb37aa66bd7176291b0f6cfe48580fb845437d8",
     "hv": 3,
     "status": "ok",
     "http": 200,
-    "chars": 3591,
+    "chars": 3592,
     "first_seen": "2026-12-16T08:11:13.331Z",
-    "last_changed": "2026-12-16T09:20:04.004Z"
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "sc27-supercomputing-org-program-papers-f0612e36": {
     "url": "https://sc27.supercomputing.org/program/papers/",
@@ -782,6 +1252,45 @@
     "chars": 23636,
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
+  },
+  "sigops-org-s-conferences-hotos-2027-ac4d93a9": {
+    "url": "https://sigops.org/s/conferences/hotos/2027/",
+    "events": [
+      "hotos-2027"
+    ],
+    "hash": "ea93ed1f5aae50db0918e058e4c7f13171e27d94580f93c881b88fa7047e9806",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1257,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "sigops-org-s-conferences-hotos-2027-cfp-html-4e5fc19b": {
+    "url": "https://sigops.org/s/conferences/hotos/2027/cfp.html",
+    "events": [
+      "hotos-2027"
+    ],
+    "hash": "0d89d47e2a59f67663cb1f267bf23ab45b6599610c5768f363f1a03de3c5c734",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 7042,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "sigops-org-s-conferences-sosp-714ca6f6": {
+    "url": "https://sigops.org/s/conferences/sosp/",
+    "events": [
+      "sosp-2027"
+    ],
+    "hash": "f2485a12e58e64e6b7579a7b3c1ee3f29800fe24606a84f83d885fa0c74503d3",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 468,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "sigsac-org-ccs-CCS2027-a9964845": {
     "url": "https://sigsac.org/ccs/CCS2027/",
@@ -822,6 +1331,32 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
   },
+  "srds-conference-org-11e4d54b": {
+    "url": "https://srds-conference.org/",
+    "events": [
+      "srds-2027"
+    ],
+    "hash": "43c271c8112f42ac69e849f9c9e7e7f68f3b5be4fb1c4a4d324f2af80f2fd352",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1458,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "tma-ifip-org-995c2292": {
+    "url": "https://tma.ifip.org/",
+    "events": [
+      "tma-2027"
+    ],
+    "hash": "673441b41693897e350979fa035e9cac398543b0b6e06ced4cc68a3603a45c29",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 3975,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "www-acsac-org-56436916": {
     "url": "https://www.acsac.org/",
     "events": [
@@ -861,6 +1396,19 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
   },
+  "www-avtokyo-org-1bdf93cb": {
+    "url": "https://www.avtokyo.org/",
+    "events": [
+      "avtokyo-2027"
+    ],
+    "hash": "7b460a24533743d0ea8e47b105cbed7af942d0acfc8d7857aec6ca55fca67ab0",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1489,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "www-blackhat-com-asia-ba52d153": {
     "url": "https://www.blackhat.com/asia/",
     "events": [
@@ -879,6 +1427,7 @@
     "url": "https://www.blackhat.com/upcoming.html",
     "events": [
       "blackhat-asia-2027",
+      "blackhat-eu-2027",
       "blackhat-usa-2027"
     ],
     "hash": null,
@@ -888,6 +1437,84 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": null,
     "error_since": "2026-12-16T07:59:53.365Z"
+  },
+  "www-botconf-eu-2cb66db2": {
+    "url": "https://www.botconf.eu/",
+    "events": [
+      "botconf-2027"
+    ],
+    "hash": "f47211c8dfaa43abf5923ff028a4814921b75d8fffbd6b79dfef00c03b325be3",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 3349,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-botconf-eu-call-for-proposals-85b7fe56": {
+    "url": "https://www.botconf.eu/call-for-proposals/",
+    "events": [
+      "botconf-2027"
+    ],
+    "hash": "a44062767bdcdf7b4421e36b0d7e2f542c3591e0102c33041fca2857f1ccf155",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 13509,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-cnsm-conf-org-fa499449": {
+    "url": "https://www.cnsm-conf.org/",
+    "events": [
+      "cnsm-2027"
+    ],
+    "hash": "37938fa5d948766ba0f7497f4bf4d580931208fd5460cdec680f25a60ac2efeb",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1343,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-codaspy-org-2027-2d6d0429": {
+    "url": "https://www.codaspy.org/2027/",
+    "events": [
+      "codaspy-2027"
+    ],
+    "hash": "98b5a99383de9e94c7475e357e8df5d4b97bce0a01b64302c9ec01cd09596e6b",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 3775,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-codaspy-org-2027-cfp-html-b6b894d3": {
+    "url": "https://www.codaspy.org/2027/cfp.html",
+    "events": [
+      "codaspy-2027"
+    ],
+    "hash": "495e24416b4fb27f97738b1cbd97b95fecbec10af7170c065a9e09a789b30acb",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 13779,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-codaspy-org-2027-important-dates-html-10a9b28b": {
+    "url": "https://www.codaspy.org/2027/important-dates.html",
+    "events": [
+      "codaspy-2027"
+    ],
+    "hash": "3370a63fc0e4a24cf48ae8f14d6906959a09eb35e06ad8db280bdb208adc7686",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2011,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "www-dimva-org-dimva2027-21e3cc62": {
     "url": "https://www.dimva.org/dimva2027/",
@@ -902,44 +1529,83 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
   },
+  "www-ecrts-org-488d3493": {
+    "url": "https://www.ecrts.org/",
+    "events": [
+      "ecrts-2027"
+    ],
+    "hash": "f927169b600f9f375b658980e4dabd596fcfd81ced297bd7f3ef1b7a6cd63ca1",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2049,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-ecrts-org-call-for-papers-a039d6ce": {
+    "url": "https://www.ecrts.org/call-for-papers/",
+    "events": [
+      "ecrts-2027"
+    ],
+    "hash": "c89661a444f6512a13843812b9c027167571a494bd8ed2f1b0a0a97ce9a4157a",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 9237,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "www-esorics2027-org-attend-location-venue-ee1d5b73": {
     "url": "https://www.esorics2027.org/attend/location-venue",
     "events": [
       "esorics-2027"
     ],
-    "hash": "e0bb99181c0a1c960891337fce9cfd3c95ad48db740b17daf74916bce247cc6a",
+    "hash": "d4cd4e19288b8b02fdff243dba2dbbec6bdfb94de87b6faf2a7797c03666e102",
     "hv": 3,
     "status": "ok",
     "http": 200,
-    "chars": 4472,
+    "chars": 4523,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "www-esorics2027-org-call-for-papers-e47bfc07": {
     "url": "https://www.esorics2027.org/call-for/papers",
     "events": [
       "esorics-2027"
     ],
-    "hash": "c26d9859d1ae958401ee468c820b470d4e0516e16ae86e332b842fafb26d0bc7",
+    "hash": "1ae5be88dfa97c8b8ec0e282207ec65c6214bd73ed60580dc91b25fe4321298d",
     "hv": 3,
     "status": "ok",
     "http": 200,
-    "chars": 6795,
+    "chars": 6846,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "www-esorics2027-org-cdf8923c": {
     "url": "https://www.esorics2027.org/",
     "events": [
       "esorics-2027"
     ],
-    "hash": "b5f44219f8f3b7802bb34124889c6687e3a42165daad7e52e1588364bbbe10bb",
+    "hash": "71538fe11f6312cb30f875df38cf0f6997e3699a72da7d0b61953146ed6f9a68",
     "hv": 3,
     "status": "ok",
     "http": 200,
-    "chars": 2275,
+    "chars": 2326,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iacr-org-meetings-asiacrypt-6f881cee": {
+    "url": "https://www.iacr.org/meetings/asiacrypt/",
+    "events": [
+      "asiacrypt-2027"
+    ],
+    "hash": "59072bb78532c6daf0e7c2a41b710d54ec83feedd66eef579fb5019e9d1902b2",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 4246,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "www-ieee-security-org-TC-CSF2027-afe254ae": {
     "url": "https://www.ieee-security.org/TC/CSF2027/",
@@ -966,6 +1632,59 @@
     "chars": 13373,
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
+  },
+  "www-iot-ipsj-or-jp-75e79f27": {
+    "url": "https://www.iot.ipsj.or.jp/",
+    "events": [
+      "iots-2026",
+      "ipsj-iot-2027"
+    ],
+    "hash": "6bee813ae56116f4cab476558c7fae658c10266490b74af04f5d89f59924063d",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1994,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iot-ipsj-or-jp-meeting-76-cfp-808a1f32": {
+    "url": "https://www.iot.ipsj.or.jp/meeting/76-cfp",
+    "events": [
+      "ipsj-iot-2027"
+    ],
+    "hash": "6eae865c5ed2bac5b3fe15e34c02e280cbee91616a6303884e623889e25140cf",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1815,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iot-ipsj-or-jp-symposium-iots2026-1dd36b65": {
+    "url": "https://www.iot.ipsj.or.jp/symposium/iots2026/",
+    "events": [
+      "iots-2026"
+    ],
+    "hash": "1d260bb8b06e05f3b7deb6684c22ec66492394e1e39ea7e25ca0fec4a7001141",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2644,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iot-ipsj-or-jp-symposium-iots2026-cfp-b7d22c55": {
+    "url": "https://www.iot.ipsj.or.jp/symposium/iots2026-cfp/",
+    "events": [
+      "iots-2026"
+    ],
+    "hash": "3cf857b49190ec5bec5fadad39e2938f407768926352285452927d996a496cfa",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2538,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "www-ipdps-org-ipdps2027-2027-call-for-papers-html-2377d904": {
     "url": "https://www.ipdps.org/ipdps2027/2027-call-for-papers.html",
@@ -1059,6 +1778,149 @@
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
   },
+  "www-iwsec-org-2027-51f24fa4": {
+    "url": "https://www.iwsec.org/2027/",
+    "events": [
+      "iwsec-2027"
+    ],
+    "hash": "f2ef98f6b5b4177fc92cd5c2bd113e5e2f189633b68094bff1ab164de2e42c01",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 169,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iwsec-org-5d3e37b0": {
+    "url": "https://www.iwsec.org/",
+    "events": [
+      "iwsec-2027"
+    ],
+    "hash": "ebe2b4dfbf1983d0776ceffb8ba8659ab470c7029aa0c80d8737e0ad38471e7e",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 3324,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iwsec-org-csec-06440e29": {
+    "url": "https://www.iwsec.org/csec/",
+    "events": [
+      "ipsj-csec-2027"
+    ],
+    "hash": "c621d0c7c824b10dc0de46df74ccc18bd7513771a62b6f500d591ed4764b8a73",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1236,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iwsec-org-css-f82518c0": {
+    "url": "https://www.iwsec.org/css/",
+    "events": [
+      "css-2027"
+    ],
+    "hash": "01db0e9e5a5526dcb4c3d0e598fad96b990678deb90ca577113d28c78e1b1a80",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2719,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iwsec-org-scis-2027-4da8b2b7": {
+    "url": "https://www.iwsec.org/scis/2027/",
+    "events": [
+      "scis-2027"
+    ],
+    "hash": "35fbad2d511ee5784a5035d6eef54ab3faec1c19e4d6f9271fef1270a27c197b",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 906,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iwsec-org-scis-2027-cfp-html-884cb264": {
+    "url": "https://www.iwsec.org/scis/2027/cfp.html",
+    "events": [
+      "scis-2027"
+    ],
+    "hash": "469a3aa33eb4c318ed25cefb678e07fa88e20fe10cc63a37f4087bfeb3464a45",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1037,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-iwsec-org-scis-2027-outline-html-90fde3c2": {
+    "url": "https://www.iwsec.org/scis/2027/outline.html",
+    "events": [
+      "scis-2027"
+    ],
+    "hash": "8bb4e6546d0e5fc1fba6c6ce450748436a6f2776320206e832256d6683b3abce",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 900,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-janog-gr-jp-4d51def7": {
+    "url": "https://www.janog.gr.jp/",
+    "events": [
+      "janog-2027"
+    ],
+    "hash": "2efdf5fcfbe90b5cfd7f533813850966c797669c7b24cf86c794e5ad29d7d7ad",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 4291,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-janog-gr-jp-meeting-janog59-58d460a4": {
+    "url": "https://www.janog.gr.jp/meeting/janog59/",
+    "events": [
+      "janog-2027"
+    ],
+    "hash": "62dc7a79ecd36db3b5d6e380b18a616ca8ed45064f1230bf0b4cdf1a78e80ce3",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2636,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-janog-gr-jp-meeting-janog59-program-lastslot-94608a52": {
+    "url": "https://www.janog.gr.jp/meeting/janog59/program-lastslot/",
+    "events": [
+      "janog-2027"
+    ],
+    "hash": "6a0621f64ee03bd1b6d393c13006d4cd9074b32041b286652beef5c2d7911cd7",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2345,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-msstconference-org-5f549a46": {
+    "url": "https://www.msstconference.org/",
+    "events": [
+      "msst-2027"
+    ],
+    "hash": "a81c9dc1e389c95612535290340f6275813235fd2068cef0008fca23b578ddb5",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 25,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "www-ndss-symposium-org-ndss2027-8aadca3e": {
     "url": "https://www.ndss-symposium.org/ndss2027/",
     "events": [
@@ -1098,6 +1960,72 @@
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
   },
+  "www-rsaconference-com-usa-f67ea98c": {
+    "url": "https://www.rsaconference.com/usa",
+    "events": [
+      "ct-rsa-2027",
+      "rsac-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
+  "www-rsaconference-com-usa-programs-cryptography-4a4703f5": {
+    "url": "https://www.rsaconference.com/usa/programs/cryptography",
+    "events": [
+      "ct-rsa-2027"
+    ],
+    "hash": null,
+    "status": "error",
+    "error": "アクセスを拒否されました（HTTP 403。ボット対策の可能性）",
+    "http": 403,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": null,
+    "error_since": "2026-12-17T06:11:51.022Z"
+  },
+  "www-seccon-jp-15-ep270220-html-795d1287": {
+    "url": "https://www.seccon.jp/15/ep270220.html",
+    "events": [
+      "seccon-2027"
+    ],
+    "hash": "75e247478684fb963309941d82e88e6ac55f2c9afa77eb7759e8f00797a1e270",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 4329,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-seccon-jp-15-seccon-conference-open-conference-en-html-16986583": {
+    "url": "https://www.seccon.jp/15/seccon_conference/open_conference_en.html",
+    "events": [
+      "seccon-2027"
+    ],
+    "hash": "24c4775998525036ac127b35637d5410c0c1e214ad48aa047b1bb617c322a421",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 3493,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-seccon-jp-92a54dea": {
+    "url": "https://www.seccon.jp/",
+    "events": [
+      "seccon-2027"
+    ],
+    "hash": "665461ab5a6ffd8d3295280e7ef086b9b4908747808ae5415e4324891af85e22",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 2137,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
   "www-sigmobile-org-mobicom-2027-9eef4b3c": {
     "url": "https://www.sigmobile.org/mobicom/2027/",
     "events": [
@@ -1123,6 +2051,45 @@
     "chars": 24698,
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T07:58:32.136Z"
+  },
+  "www-sigmobile-org-mobisys-2027-d15847c0": {
+    "url": "https://www.sigmobile.org/mobisys/2027/",
+    "events": [
+      "mobisys-2027"
+    ],
+    "hash": "4eb4cc327d2be1516c454df29b9b5bf22227e6bfcfcfe07749ad8fbce0097536",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1295,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-sigos-ipsj-or-jp-a6accda0": {
+    "url": "https://www.sigos.ipsj.or.jp/",
+    "events": [
+      "comsys-2027"
+    ],
+    "hash": "e36b4e7efb022528514b782d70cbc85e37f8e369f338448f6e5803b8f4c5d036",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 1486,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-sigos-ipsj-or-jp-event-comsys2026-5c1817c5": {
+    "url": "https://www.sigos.ipsj.or.jp/event/comsys2026/",
+    "events": [
+      "comsys-2027"
+    ],
+    "hash": "4e4fa90a09285716aa55f6011ce9c569d636257b37d74b6c38cfc94a525db12f",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 16814,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "www-sigos-ipsj-or-jp-event-sigos2027-02-8d9da56c": {
     "url": "https://www.sigos.ipsj.or.jp/event/sigos2027-02/",
@@ -1220,13 +2187,13 @@
     "events": [
       "soups-2027"
     ],
-    "hash": "364cd8353324331757b7f9964d5fd5dc5388af7cc5120529b79d22da768b1d9a",
+    "hash": "06bc406d2eba9328d1467e164697e16f4fd1df57a89c2b5a330d5856db56f6c9",
     "hv": 3,
     "status": "ok",
     "http": 200,
-    "chars": 1453,
+    "chars": 1806,
     "first_seen": "2026-12-16T07:58:32.136Z",
-    "last_changed": "2026-12-16T07:58:32.136Z"
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "www-usenix-org-conference-usenixsecurity27-call-for-papers-869dd224": {
     "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
@@ -1253,6 +2220,32 @@
     "chars": 57231,
     "first_seen": "2026-12-16T07:58:32.136Z",
     "last_changed": "2026-12-16T09:20:04.004Z"
+  },
+  "www-usenix-org-conference-woot27-7a6ef21a": {
+    "url": "https://www.usenix.org/conference/woot27",
+    "events": [
+      "woot-2027"
+    ],
+    "hash": "04f451c479ea34c6001c475c04a7f406e0798851c720c86e94a105b6fb44523c",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 6010,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "www-usenix-org-conference-woot27-call-for-papers-7515ca3d": {
+    "url": "https://www.usenix.org/conference/woot27/call-for-papers",
+    "events": [
+      "woot-2027"
+    ],
+    "hash": "e680ffe11036d0c892b82bff3c4b32f76b36fe92026a26dac11ad11a7566509d",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 18798,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   },
   "www-vldb-org-2027-87c6f052": {
     "url": "https://www.vldb.org/2027/",
@@ -1292,5 +2285,31 @@
     "chars": 1074,
     "first_seen": "2026-12-16T08:11:13.331Z",
     "last_changed": "2026-12-16T08:11:13.331Z"
+  },
+  "xsig-ipsj-or-jp-2026-72bcf521": {
+    "url": "https://xsig.ipsj.or.jp/2026/",
+    "events": [
+      "xsig-2027"
+    ],
+    "hash": "31fe72c41c5f5fad1ff56dc9bd8114c7c713256277309a73e21460a37462d95a",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 20242,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
+  },
+  "xsig-ipsj-or-jp-8cab8ecd": {
+    "url": "https://xsig.ipsj.or.jp/",
+    "events": [
+      "xsig-2027"
+    ],
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "hv": 3,
+    "status": "ok",
+    "http": 200,
+    "chars": 0,
+    "first_seen": "2026-12-17T06:11:51.022Z",
+    "last_changed": "2026-12-17T06:11:51.022Z"
   }
 }
