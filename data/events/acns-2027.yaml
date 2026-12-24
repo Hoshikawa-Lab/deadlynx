@@ -8,6 +8,9 @@ deadlines:
   - { kind: notification, cycle: "Cycle 1", date: 2026-11-26, timezone: AoE }
   - { kind: submission,   cycle: "Cycle 2", date: 2027-01-21, timezone: AoE }
   - { kind: notification, cycle: "Cycle 2", date: 2027-03-25, timezone: AoE }
+  - { kind: submission, date: 2027-04-05, timezone: AoE }
+  - { kind: notification, date: 2027-04-19, timezone: AoE }
+  - { kind: camera_ready, date: 2027-05-24, timezone: AoE }
 links:
   website: https://acns2027.isg.rhul.ac.uk/
   cfp: https://acns2027.isg.rhul.ac.uk/calls/papers
